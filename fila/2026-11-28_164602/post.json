@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "Como melhorar escanteios e saques",
+  "subtitulo": "5 dicas práticas para brilhar no futebol e no vôlei",
+  "slides": [
+    {
+      "titulo": "Posicione os parceiros corretamente",
+      "texto": "Alinhe os atacantes nas áreas certas; no futebol, zona de cabeça, no vôlei, zona de saque, para confundir a defesa.",
+      "foto": "football corner setup"
+    },
+    {
+      "titulo": "Escolha a bola certa",
+      "texto": "Use bola com superfície adequada; futebol com pressão correta, vôlei com grip leve, isso garante controle e velocidade.",
+      "foto": "volleyball ball grip"
+    },
+    {
+      "titulo": "Domine a técnica de chute",
+      "texto": "Treine o movimento de perna, ponto de contato e follow‑through; no saque, foque no braço, pulso e ângulo para maior precisão.",
+      "foto": "soccer free kick technique"
+    },
+    {
+      "titulo": "Leia a defesa antes de agir",
+      "texto": "Observe a posição dos zagueiros ou bloqueadores; ajuste a curva ou direção do saque para explorar espaços vulneráveis.",
+      "foto": "defense reading soccer"
+    },
+    {
+      "titulo": "Treinos curtos, alta intensidade",
+      "texto": "Dedique 10 minutos diários a repetições de escanteios e saques com pressão crescente; qualidade supera quantidade.",
+      "foto": "intense training drill"
+    }
+  ],
+  "chamada_final": "Salve e compartilhe para melhorar seu jogo",
+  "legenda": "🚀 Quer melhorar seus escanteios no futebol e seus saques no vôlei? Deslize para o lado e descubra dicas rápidas que você pode aplicar hoje mesmo. \n\n🔍 Cada slide traz um ponto específico, fácil de praticar e que faz diferença nas partidas. Experimente e veja a evolução! \n\n💬 Comente qual dica você vai testar primeiro e não esqueça de seguir para mais curiosidades esportivas.",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "esportes",
+    "dicas",
+    "treinamento",
+    "escanteio",
+    "saque",
+    "futebolbrasil",
+    "volei",
+    "aprendendo",
+    "esporte"
+  ],
+  "foto_capa": "football volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-11-28T16:46-03:00",
+  "fotos": {
+    "capa": {
+      "id": 35252091,
+      "busca": "football volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/35252091/pexels-photo-35252091.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Fer Strange",
+      "pagina": "https://www.pexels.com/photo/dramatic-indoor-volleyball-game-action-shot-35252091/"
+    },
+    "slides": [
+      {
+        "id": 6578121,
+        "busca": "football corner setup",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6578121/pexels-photo-6578121.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Chris K",
+        "pagina": "https://www.pexels.com/photo/brown-footballs-on-the-green-grass-field-6578121/"
+      },
+      {
+        "id": 6203672,
+        "busca": "volleyball ball grip",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203672/pexels-photo-6203672.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/photograph-of-a-man-in-a-black-shirt-posing-with-a-volleyball-6203672/"
+      },
+      {
+        "id": 29388520,
+        "busca": "soccer free kick technique",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/29388520/pexels-photo-29388520.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/male-soccer-player-kicking-ball-on-field-29388520/"
+      },
+      {
+        "id": 17955603,
+        "busca": "defense reading soccer",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/17955603/pexels-photo-17955603.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Israel Torres",
+        "pagina": "https://www.pexels.com/photo/men-playing-soccer-on-a-field-17955603/"
+      },
+      {
+        "id": 38615974,
+        "busca": "intense training drill",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38615974/pexels-photo-38615974.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-players-during-intense-training-session-38615974/"
+      }
+    ]
+  }
+}
