@@ -1,0 +1,96 @@
+{
+  "tema": "areia",
+  "titulo": "Domine passes certeiros em dois esportes",
+  "subtitulo": "Dicas práticas para melhorar sua precisão no futebol e no voleibol",
+  "slides": [
+    {
+      "titulo": "Posição dos pés correta",
+      "texto": "Mantenha os pés alinhados ao alvo, flexione levemente os joelhos e distribua o peso para gerar controle.",
+      "foto": "football foot positioning"
+    },
+    {
+      "titulo": "Use o quadril para força",
+      "texto": "Gire o quadril ao chutar ou sacar, isso adiciona potência sem sacrificar a precisão.",
+      "foto": "volleyball serve motion"
+    },
+    {
+      "titulo": "Olhe para o ponto de contato",
+      "texto": "Foque no ponto exato onde a bola será tocada; no futebol, a parte interna do pé, no vôlei, as mãos.",
+      "foto": "soccer ball contact"
+    },
+    {
+      "titulo": "Treine com alvos pequenos",
+      "texto": "Monte cones ou círculos no campo e na quadra; pratique passes mirando nesses alvos para refinar a mira.",
+      "foto": "target practice sports"
+    },
+    {
+      "titulo": "Feedback imediato",
+      "texto": "Grave seus treinos e reveja, corrigindo postura e ajuste de força para evoluir rapidamente.",
+      "foto": "sports video analysis"
+    }
+  ],
+  "chamada_final": "Salve este post e treine hoje mesmo!",
+  "legenda": "Quer melhorar seus passes tanto no futebol quanto no vôlei? 🤔\nDeslize para descobrir cinco dicas práticas que vão elevar sua precisão.\nTeste cada passo nos treinos e sinta a diferença imediatamente! 🚀\nComente qual dica funcionou melhor e siga para mais conteúdo como este.",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "passes",
+    "treinamento\",\"esporte\",\"dicas\",\"curiosidades\",\"melhorarjogo\",\"treinoeficaz\",\"jogadores"
+  ],
+  "foto_capa": "football volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-11-29T17:12-03:00",
+  "fotos": {
+    "capa": {
+      "id": 24868858,
+      "busca": "football volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/24868858/pexels-photo-24868858.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Dmitry Ovsyannikov",
+      "pagina": "https://www.pexels.com/photo/woman-playing-volleyball-on-beach-24868858/"
+    },
+    "slides": [
+      {
+        "id": 37926562,
+        "busca": "football foot positioning",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/37926562/pexels-photo-37926562.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-player-kicking-ball-on-sunny-field-37926562/"
+      },
+      {
+        "id": 12169351,
+        "busca": "volleyball serve motion",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169351/pexels-photo-12169351.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/people-playing-beach-volleyball-12169351/"
+      },
+      {
+        "id": 9519554,
+        "busca": "soccer ball contact",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/9519554/pexels-photo-9519554.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Anastasia  Shuraeva",
+        "pagina": "https://www.pexels.com/photo/white-and-red-soccer-ball-on-green-grass-field-9519554/"
+      },
+      {
+        "id": 6669396,
+        "busca": "target practice sports",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6669396/pexels-photo-6669396.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/steel-cans-on-top-of-archery-target-6669396/"
+      },
+      {
+        "id": 9750839,
+        "busca": "sports video analysis",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/9750839/pexels-photo-9750839.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Aslam Jawaid",
+        "pagina": "https://www.pexels.com/photo/man-with-a-tv-camera-filming-a-soccer-match-9750839/"
+      }
+    ]
+  }
+}
