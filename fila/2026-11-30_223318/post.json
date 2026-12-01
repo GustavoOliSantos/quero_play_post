@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "Como passar com mais precisão",
+  "subtitulo": "Dicas práticas para futebol e vôlei que elevam sua técnica",
+  "slides": [
+    {
+      "titulo": "Posicione os pés corretamente",
+      "texto": "Base estável garante controle. Mantenha os pés na largura dos ombros e levemente flexionados antes de tocar a bola.",
+      "foto": "football player foot positioning"
+    },
+    {
+      "titulo": "Use a parte interna do pé",
+      "texto": "No futebol, toque com a parte interna do pé; no vôlei, use as mãos abertas, distribuindo a força uniformemente.",
+      "foto": "volleyball hand contact"
+    },
+    {
+      "titulo": "Direcione a bola com o tronco",
+      "texto": "Aponte peito ou ombro para o alvo. No vôlei, alinhe o corpo com a trajetória desejada para maior precisão.",
+      "foto": "athlete torso alignment"
+    },
+    {
+      "titulo": "Treine repetições curtas e rápidas",
+      "texto": "Faça séries de 5 a 10 passes precisos, focando na técnica. Repita 3 a 4 vezes por treino para melhorar consistência.",
+      "foto": "soccer passing drill"
+    },
+    {
+      "titulo": "Não foque só na bola",
+      "texto": "Observe o ponto de contato e o alvo ao mesmo tempo. No vôlei, mantenha os olhos na quadra e não apenas na bola.",
+      "foto": "volleyball player eyes"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e treine agora!",
+  "legenda": "Você já sentiu que seus passes perdem precisão nos momentos decisivos? 🤔\n\nConfira essas 5 dicas simples que funcionam tanto no futebol quanto no vôlei. Cada passo foi pensado para melhorar seu controle e confiança.\n\nDeslize para o lado e descubra o que mudar na sua prática. Depois, deixe nos comentários qual dica você vai aplicar hoje! 💬\n\nCurta, siga o perfil e compartilhe com quem precisa melhorar os passes!",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "passes",
+    "tecnica",
+    "esporte",
+    "dicas",
+    "treinamento",
+    "curiosidades",
+    "futebolbrasileiro",
+    "volei",
+    "aprendizado",
+    "skill"
+  ],
+  "foto_capa": "football volleyball crossover",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-11-30T22:33-03:00",
+  "fotos": {
+    "capa": {
+      "id": 11894154,
+      "busca": "football volleyball crossover",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/11894154/pexels-photo-11894154.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Priscila Almeida",
+      "pagina": "https://www.pexels.com/photo/men-playing-beach-volleyball-11894154/"
+    },
+    "slides": [
+      {
+        "id": 38455387,
+        "busca": "football player foot positioning",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38455387/pexels-photo-38455387.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/young-soccer-player-kicking-ball-on-field-38455387/"
+      },
+      {
+        "id": 13787820,
+        "busca": "volleyball hand contact",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/13787820/pexels-photo-13787820.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "PlusCalidad Importaciones",
+        "pagina": "https://www.pexels.com/photo/a-person-holding-a-volleyball-13787820/"
+      },
+      {
+        "id": 14623671,
+        "busca": "athlete torso alignment",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/14623671/pexels-photo-14623671.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Miguel González",
+        "pagina": "https://www.pexels.com/photo/a-man-working-out-14623671/"
+      },
+      {
+        "id": 37926212,
+        "busca": "soccer passing drill",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/37926212/pexels-photo-37926212.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-players-practicing-on-an-outdoor-field-37926212/"
+      },
+      {
+        "id": 6180405,
+        "busca": "volleyball player eyes",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6180405/pexels-photo-6180405.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/a-man-holding-a-ball-6180405/"
+      }
+    ]
+  }
+}
