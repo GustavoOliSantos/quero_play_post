@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Descubra fatos que mudam o jogo",
+  "subtitulo": "5 curiosidades surpreendentes que poucos conhecem no futebol e no vôlei",
+  "slides": [
+    {
+      "titulo": "Gol de bicicleta no futebol",
+      "texto": "A primeira bicicleta oficial foi marcada por René Higuita em 1995, inspirando jogadas criativas ao redor do mundo.",
+      "foto": "football bicycle kick"
+    },
+    {
+      "titulo": "Saques no vôlei mais rápidos",
+      "texto": "O recorde de saque mais veloz chega a 138 km/h, alcançado por Ivan Zaytsev em 2018, mostrando o poder do braço e técnica.",
+      "foto": "volleyball serve speed"
+    },
+    {
+      "titulo": "Número de jogadores na quadra",
+      "texto": "No futebol, são 11 por equipe; no vôlei, apenas 6, exigindo estratégias diferentes de ocupação e cobertura.",
+      "foto": "football team lineup"
+    },
+    {
+      "titulo": "Bolas diferentes e suas curvaturas",
+      "texto": "A bola de futebol tem 32 painéis, facilitando curvas; a de vôlei é mais lisa, favorecendo trajetórias diretas e efeito de salto.",
+      "foto": "football volleyball balls"
+    },
+    {
+      "titulo": "Treinos de reação rápida",
+      "texto": "Exercícios de reflexos com bolas leves melhoram respostas tanto para chutes inesperados quanto para bloqueios rápidos.",
+      "foto": "reaction training drills"
+    }
+  ],
+  "chamada_final": "Salve este post e marque quem vai curtir",
+  "legenda": "Você sabia que o futebol e o vôlei guardam segredos incríveis? 🤔\n\nNeste carrossel eu reuni 5 curiosidades que vão mudar sua forma de ver esses esportes.\n\nDeslize para o lado e descubra cada detalhe, depois compartilhe com os amigos que amam bola! ⚽🏐\n\nComente qual fato te surpreendeu mais e siga para mais conteúdo como este! 💬",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "esporte",
+    "futebolbrasileiro",
+    "voleibol",
+    "fatos",
+    "aprendendo",
+    "dicasdeesporte",
+    "curiosidadeesportiva"
+  ],
+  "foto_capa": "football volleyball collage",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-02T07:30-03:00",
+  "fotos": {
+    "capa": {
+      "id": 12169163,
+      "busca": "football volleyball collage",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/12169163/pexels-photo-12169163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "RDNE Stock project",
+      "pagina": "https://www.pexels.com/photo/man-holding-a-volleyball-ball-on-a-beach-and-smiling-12169163/"
+    },
+    "slides": [
+      {
+        "id": 32190743,
+        "busca": "football bicycle kick",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32190743/pexels-photo-32190743.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/intense-soccer-match-with-dynamic-action-shot-32190743/"
+      },
+      {
+        "id": 6180389,
+        "busca": "volleyball serve speed",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6180389/pexels-photo-6180389.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/a-woman-playing-volleyball-6180389/"
+      },
+      {
+        "id": 38083557,
+        "busca": "football team lineup",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38083557/pexels-photo-38083557.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kyi HtetLinn",
+        "pagina": "https://www.pexels.com/photo/young-men-s-football-team-in-green-jerseys-lining-up-38083557/"
+      },
+      {
+        "id": 16069805,
+        "busca": "football volleyball balls",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/16069805/pexels-photo-16069805.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Ludovic Delot",
+        "pagina": "https://www.pexels.com/photo/volleyball-ball-on-sand-16069805/"
+      },
+      {
+        "id": 7187841,
+        "busca": "reaction training drills",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/7187841/pexels-photo-7187841.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/a-man-kicking-a-soccer-ball-7187841/"
+      }
+    ]
+  }
+}
