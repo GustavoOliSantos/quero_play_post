@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "Como defender melhor no campo e quadra",
+  "subtitulo": "Dicas práticas para melhorar sua defesa no futebol e no vôlei",
+  "slides": [
+    {
+      "titulo": "Entenda a zona de cobertura",
+      "texto": "Identifique a área que você deve proteger, evitando espaços vazios que o adversário pode explorar.",
+      "foto": "football defensive zone"
+    },
+    {
+      "titulo": "Posicionamento dos pés",
+      "texto": "Mantenha os pés afastados na largura dos ombros e levemente flexionados para reagir rapidamente.",
+      "foto": "soccer foot positioning"
+    },
+    {
+      "titulo": "Uso correto dos braços",
+      "texto": "No vôlei, eleve os braços em ângulo 45° para bloquear; no futebol, use-os para equilibrar e desviar passes.",
+      "foto": "volleyball block arms"
+    },
+    {
+      "titulo": "Leia a intenção do adversário",
+      "texto": "Observe a postura e o olhar do atacante; isso indica direção da jogada e permite antecipar o movimento.",
+      "foto": "football player reading"
+    },
+    {
+      "titulo": "Treino rápido de reação",
+      "texto": "Faça exercícios de 30 segundos de toque rápido na bola, alternando entre pés e mãos, três séries por treino.",
+      "foto": "reaction drill sports"
+    }
+  ],
+  "chamada_final": "Salve, siga e comente sua dica favorita",
+  "legenda": "Aprenda a defender como um profissional tanto no futebol quanto no vôlei. Cada dica foi pensada para ser aplicada imediatamente nos treinos. 📈\n\nDeslize para o lado e descubra o passo a passo que vai transformar sua postura defensiva. 👀\n\nCurtiu? Salve o post, siga o perfil e compartilhe sua própria experiência nos comentários! 🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "defesa",
+    "dicasesportivas",
+    "treinos",
+    "futebolbrasil",
+    "voleibol",
+    "esporte",
+    "futeboldefesa",
+    "voleiboldicas",
+    "aprendizado",
+    "treinoeficaz"
+  ],
+  "foto_capa": "football volleyball defense",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-03T11:49-03:00",
+  "fotos": {
+    "capa": {
+      "id": 6203538,
+      "busca": "football volleyball defense",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/6203538/pexels-photo-6203538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Pavel Danilyuk",
+      "pagina": "https://www.pexels.com/photo/man-in-black-t-shirt-playing-volleyball-6203538/"
+    },
+    "slides": [
+      {
+        "id": 9935434,
+        "busca": "football defensive zone",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/9935434/pexels-photo-9935434.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Sean P. Twomey",
+        "pagina": "https://www.pexels.com/photo/football-players-on-field-9935434/"
+      },
+      {
+        "id": 38314246,
+        "busca": "soccer foot positioning",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38314246/pexels-photo-38314246.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mytho Digital",
+        "pagina": "https://www.pexels.com/photo/action-shot-of-soccer-player-kicking-ball-38314246/"
+      },
+      {
+        "id": 4425263,
+        "busca": "volleyball block arms",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/4425263/pexels-photo-4425263.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Wendy Wei",
+        "pagina": "https://www.pexels.com/photo/femal-volleyball-game-4425263/"
+      },
+      {
+        "id": 32285266,
+        "busca": "football player reading",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32285266/pexels-photo-32285266.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/professional-football-match-in-action-during-sunset-32285266/"
+      },
+      {
+        "id": 37107352,
+        "busca": "reaction drill sports",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/37107352/pexels-photo-37107352.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Erick Ortega",
+        "pagina": "https://www.pexels.com/photo/youth-football-training-in-toluca-de-lerdo-37107352/"
+      }
+    ]
+  }
+}
