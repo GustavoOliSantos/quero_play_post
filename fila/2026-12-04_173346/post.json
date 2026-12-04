@@ -1,0 +1,103 @@
+{
+  "tema": "areia",
+  "titulo": "5 dicas para defesa imbatível",
+  "subtitulo": "Aprenda a posicionar corretamente no futebol e no vôlei",
+  "slides": [
+    {
+      "titulo": "Entenda a zona defensiva",
+      "texto": "No futebol, a zona protege áreas críticas; no vôlei, a zona cobre a quadra inteira, reduzindo espaços livres para o ataque adversário.",
+      "foto": "soccer defensive zone"
+    },
+    {
+      "titulo": "Posicione-se no fundo",
+      "texto": "Fique a 3 a 5 metros da linha de fundo, pronto para interceptar cruzamentos ou ataques de saque, mantendo equilíbrio e visão ampla.",
+      "foto": "volleyball backcourt position"
+    },
+    {
+      "titulo": "Cobertura lateral efetiva",
+      "texto": "Desloque-se lateralmente mantendo a distância de 2 metros entre parceiros; assim você cobre mais espaço e evita buracos na defesa.",
+      "foto": "soccer lateral cover"
+    },
+    {
+      "titulo": "Comunicação constante",
+      "texto": "Use chamadas curtas como 'eu' ou 'cobro' para evitar sobreposições; no vôlei, grite 'eu' ao subir para o bloqueio.",
+      "foto": "volleyball players communicating"
+    },
+    {
+      "titulo": "Treino rápido de reação",
+      "texto": "Pratique 30‑segundos de trocas rápidas de marcação com cones; aumenta velocidade de resposta tanto no gramado quanto na quadra.",
+      "foto": "soccer reaction drill"
+    }
+  ],
+  "chamada_final": "Salve este post e treine sua defesa hoje",
+  "legenda": "Você sabia que pequenos ajustes no posicionamento podem mudar o resultado de um jogo? 🤔\n\nNeste carrossel mostro 5 dicas práticas que funcionam tanto no futebol quanto no vôlei. Cada slide traz um passo simples para você aplicar já nos treinos.\n\nDeslize para o lado e descubra como melhorar sua defesa. 🚀\n\nCurtiu? Deixe seu comentário, salve e siga para mais curiosidades esportivas!",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "defesa",
+    "dicasesportivas",
+    "posicionamento",
+    "treinamentofutebol",
+    "treinamentovolei",
+    "curiosidadesesportivas",
+    "esporte",
+    "aprendendo",
+    "tacticas"
+  ],
+  "foto_capa": "defensive positioning action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-04T17:33-03:00",
+  "fotos": {
+    "capa": {
+      "id": 598622,
+      "busca": "defensive positioning action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/598622/pexels-photo-598622.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Coco Championship",
+      "pagina": "https://www.pexels.com/photo/fighter-doing-flying-kick-598622/"
+    },
+    "slides": [
+      {
+        "id": 38060781,
+        "busca": "soccer defensive zone",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38060781/pexels-photo-38060781.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-match-with-goalkeeper-in-pink-uniform-38060781/"
+      },
+      {
+        "id": 12169194,
+        "busca": "volleyball backcourt position",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169194/pexels-photo-12169194.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/man-and-woman-having-fun-and-racing-on-a-beach-after-playing-beach-volleyball-12169194/"
+      },
+      {
+        "id": 38616022,
+        "busca": "soccer lateral cover",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38616022/pexels-photo-38616022.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-players-competing-in-outdoor-match-38616022/"
+      },
+      {
+        "id": 12169075,
+        "busca": "volleyball players communicating",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169075/pexels-photo-12169075.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/men-fist-bumping-under-a-volleyball-net-playing-beach-volleyball-12169075/"
+      },
+      {
+        "id": 30585028,
+        "busca": "soccer reaction drill",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/30585028/pexels-photo-30585028.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/men-training-on-field-for-soccer-practice-30585028/"
+      }
+    ]
+  }
+}
