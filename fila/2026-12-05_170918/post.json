@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Melhore chute e saque hoje",
+  "subtitulo": "Passos simples para evoluir no futebol e no vôlei",
+  "slides": [
+    {
+      "titulo": "Aquecimento específico",
+      "texto": "Prepare músculos com exercícios de mobilidade para pernas e braços, evitando lesões e aumentando potência nos primeiros minutos de jogo",
+      "foto": "football warm up"
+    },
+    {
+      "titulo": "Posicionamento da bola",
+      "texto": "No futebol, coloque a bola levemente à frente do pé de apoio; no vôlei, alinhe o braço com a trajetória da bola para maior controle",
+      "foto": "volleyball serve stance"
+    },
+    {
+      "titulo": "Contato correto",
+      "texto": "Use a parte interna do pé para chutes curtos e o peito do pé para tiros longos; no saque, golpeie a bola com a palma aberta e dedos firmes",
+      "foto": "football foot contact"
+    },
+    {
+      "titulo": "Erros comuns a evitar",
+      "texto": "Não segure a bola demais antes do chute; evite lançar o braço demais ao sacar, pois perde velocidade e precisão",
+      "foto": "volleyball serving mistake"
+    },
+    {
+      "titulo": "Prática de 5 minutos",
+      "texto": "Reserve cinco minutos diários para exercícios de chute contra a parede e saques contra a rede; consistência gera melhora rápida",
+      "foto": "football wall drill"
+    }
+  ],
+  "chamada_final": "Salve e compartilhe para evoluir sempre",
+  "legenda": "Quer melhorar seu chute no futebol e seu saque no vôlei? 🚀 Vamos juntos descobrir passos simples que fazem diferença.\n\nDeslize para o lado e acompanhe cada dica prática, do aquecimento ao treino rápido de 5 minutos. Cada slide traz um detalhe que você pode aplicar hoje.\n\nCurtiu? Marca um amigo que precisa dessas dicas e não esqueça de seguir para mais curiosidades esportivas! 💡",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidadesesportivas",
+    "dicaesportiva",
+    "treinosrapidos",
+    "chuteperfeito",
+    "saquepreciso",
+    "esportelife",
+    "melhordojogo",
+    "aprendaesporte"
+  ],
+  "foto_capa": "football volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-05T17:09-03:00",
+  "fotos": {
+    "capa": {
+      "id": 28037036,
+      "busca": "football volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/28037036/pexels-photo-28037036.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Alan Morales",
+      "pagina": "https://www.pexels.com/photo/a-man-is-playing-volleyball-on-the-beach-28037036/"
+    },
+    "slides": [
+      {
+        "id": 32205424,
+        "busca": "football warm up",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32205424/pexels-photo-32205424.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/footballer-stretching-on-green-field-outdoors-32205424/"
+      },
+      {
+        "id": 12169043,
+        "busca": "volleyball serve stance",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169043/pexels-photo-12169043.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/man-standing-on-sandy-beach-preparing-for-serving-ball-12169043/"
+      },
+      {
+        "id": 3886235,
+        "busca": "football foot contact",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/3886235/pexels-photo-3886235.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "R F",
+        "pagina": "https://www.pexels.com/photo/anonymous-soccer-player-on-field-during-match-3886235/"
+      },
+      {
+        "id": 6180428,
+        "busca": "volleyball serving mistake",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6180428/pexels-photo-6180428.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/a-man-playing-volleyball-on-the-beach-6180428/"
+      },
+      {
+        "id": 37926487,
+        "busca": "football wall drill",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/37926487/pexels-photo-37926487.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-player-practicing-on-sunny-day-outdoors-37926487/"
+      }
+    ]
+  }
+}
