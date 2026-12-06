@@ -1,0 +1,103 @@
+{
+  "tema": "areia",
+  "titulo": "Quando futebol e vôlei se cruzam",
+  "subtitulo": "Descubra fatos inesperados que ligam os dois esportes mais amados do Brasil",
+  "slides": [
+    {
+      "titulo": "Jogadores que brilharam nos dois",
+      "texto": "Alguns atletas já vestiram a camisa de clube e também jogaram vôlei profissional, como o brasileiro Zé Roberto, que brilhou no futebol e no vôlei de praia.",
+      "foto": "football volleyball crossover"
+    },
+    {
+      "titulo": "Saque no vôlei: regra única",
+      "texto": "No vôlei, o saque pode ser feito pulando, permitindo maior velocidade e força. Essa regra diferencia o saque de futebol, onde não há salto no chute.",
+      "foto": "volleyball jump serve"
+    },
+    {
+      "titulo": "Cartão amarelo: origem curiosa",
+      "texto": "O cartão amarelo surgiu no rugby e foi adotado no futebol em 1970, tornando‑se símbolo universal de advertência ao jogador.",
+      "foto": "football yellow card"
+    },
+    {
+      "titulo": "Por que seis no vôlei",
+      "texto": "O voleibol tem seis jogadores por equipe porque assim a quadra fica equilibrada entre ataque e defesa, permitindo jogadas rápidas e estratégicas.",
+      "foto": "volleyball six players"
+    },
+    {
+      "titulo": "Bicicleta: técnica lendária",
+      "texto": "A bicicleta foi popularizada por Pelé nos anos 60 e hoje é celebrada como um dos gols mais difíceis e vistosos do futebol.",
+      "foto": "football bicycle kick"
+    }
+  ],
+  "chamada_final": "Salve este post, siga e compartilhe sua curiosidade favorita",
+  "legenda": "Você sabia que futebol e vôlei têm curiosidades que se cruzam? 🤔\nDeslize para descobrir fatos surpreendentes que poucos conhecem, de jogadores que atuaram nos dois esportes a regras curiosas.\nCurtiu? Salve, siga o perfil e comente qual curiosidade te impressionou mais! 🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "esportes",
+    "Brasil",
+    "futebolbrasileiro",
+    "voleiBrasil",
+    "sportfacts",
+    "dicasdesportivas",
+    "curiosidadefutebol",
+    "curiosidadevolei"
+  ],
+  "foto_capa": "football volleyball collage",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-06T17:09-03:00",
+  "fotos": {
+    "capa": {
+      "id": 10350236,
+      "busca": "football volleyball collage",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/10350236/pexels-photo-10350236.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "cottonbro studio",
+      "pagina": "https://www.pexels.com/photo/woman-holding-a-ball-while-looking-down-10350236/"
+    },
+    "slides": [
+      {
+        "id": 28847731,
+        "busca": "football volleyball crossover",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/28847731/pexels-photo-28847731.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Vinícius Vieira ft",
+        "pagina": "https://www.pexels.com/photo/beach-volleyball-game-on-rio-de-janeiro-sand-28847731/"
+      },
+      {
+        "id": 6203533,
+        "busca": "volleyball jump serve",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203533/pexels-photo-6203533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/group-of-people-playing-volleyball-6203533/"
+      },
+      {
+        "id": 12091717,
+        "busca": "football yellow card",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12091717/pexels-photo-12091717.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Robo Michalec",
+        "pagina": "https://www.pexels.com/photo/athletes-playing-soccer-in-brown-grass-field-12091717/"
+      },
+      {
+        "id": 12169376,
+        "busca": "volleyball six players",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169376/pexels-photo-12169376.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/group-of-friends-joining-hands-12169376/"
+      },
+      {
+        "id": 32190681,
+        "busca": "football bicycle kick",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32190681/pexels-photo-32190681.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-goalkeeper-in-action-during-match-32190681/"
+      }
+    ]
+  }
+}
