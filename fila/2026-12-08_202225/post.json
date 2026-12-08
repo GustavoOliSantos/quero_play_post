@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "5 fatos que mudam sua visão",
+  "subtitulo": "Descubra detalhes surpreendentes que poucos conhecem",
+  "slides": [
+    {
+      "titulo": "Como nasce a bola perfeita",
+      "texto": "A bola oficial tem 32 painéis costurados à mão, garantindo aerodinâmica estável em todas as condições.",
+      "foto": "soccer ball stitching"
+    },
+    {
+      "titulo": "O segredo do saque potente",
+      "texto": "No voleibol, o salto aliado ao arco completo da mão gera energia extra, aumentando a velocidade em até 30%.",
+      "foto": "volleyball jump serve"
+    },
+    {
+      "titulo": "Por que o goleiro usa luvas",
+      "texto": "Luvas absorvem o impacto da bola, reduzem vibrações e melhoram o grip, evitando lesões nas mãos durante chutes fortes.",
+      "foto": "soccer goalkeeper gloves"
+    },
+    {
+      "titulo": "Erros comuns ao bloquear",
+      "texto": "Pressionar a rede antes do contato e não alinhar as mãos ao centro da bola são falhas que reduzem a eficácia do bloqueio.",
+      "foto": "volleyball block mistake"
+    },
+    {
+      "titulo": "Mito: bola inflada corre mais",
+      "texto": "A pressão ideal da bola garante previsibilidade; bola muito cheia pode perder controle e gerar trajetórias irregulares, prejudicando o jogo.",
+      "foto": "soccer ball pressure"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e compartilhe com amigos",
+  "legenda": "Você sabia que detalhes como a costura da bola ou a postura no saque podem mudar tudo? Descubra cada curiosidade nos slides e veja como aplicar no seu treino ou nas partidas. 👉 Arraste para o lado e aprenda algo novo agora! 🎯 Curtiu? Salve, comente e siga para mais fatos surpreendentes!",
+  "hashtags": [
+    "futebol curiosidades",
+    "voleibol curiosidades",
+    "esportes",
+    "futebolbrasil",
+    "volei",
+    "curiosidadesdesportivas",
+    "aprendizado",
+    "dicasdeesporte",
+    "fatosinteressantes",
+    "esporteeficaz",
+    "knowledgefootball",
+    "volleyballtips"
+  ],
+  "foto_capa": "soccer volleyball stadium",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-08T20:22-03:00",
+  "fotos": {
+    "capa": {
+      "id": 34649310,
+      "busca": "soccer volleyball stadium",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/34649310/pexels-photo-34649310.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "El gringo photo",
+      "pagina": "https://www.pexels.com/photo/professional-soccer-team-training-at-stadium-34649310/"
+    },
+    "slides": [
+      {
+        "id": 39309596,
+        "busca": "soccer ball stitching",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/39309596/pexels-photo-39309596.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mahmoud Zakariya",
+        "pagina": "https://www.pexels.com/photo/bright-green-and-orange-soccer-balls-indoor-setup-39309596/"
+      },
+      {
+        "id": 34875783,
+        "busca": "volleyball jump serve",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/34875783/pexels-photo-34875783.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Quang Vuong",
+        "pagina": "https://www.pexels.com/photo/energetic-volleyball-match-in-indoor-gymnasium-34875783/"
+      },
+      {
+        "id": 24279971,
+        "busca": "soccer goalkeeper gloves",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/24279971/pexels-photo-24279971.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Laura Rincón",
+        "pagina": "https://www.pexels.com/photo/goalkeeper-jumping-for-the-ball-24279971/"
+      },
+      {
+        "id": 12169199,
+        "busca": "volleyball block mistake",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169199/pexels-photo-12169199.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/men-playing-beach-volleyball-12169199/"
+      },
+      {
+        "id": 21792470,
+        "busca": "soccer ball pressure",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/21792470/pexels-photo-21792470.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Ân Văn Trịnh Thiên",
+        "pagina": "https://www.pexels.com/photo/soccer-balls-on-grass-21792470/"
+      }
+    ]
+  }
+}
