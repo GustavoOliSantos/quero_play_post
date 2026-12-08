@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "5 segredos que mudam o jogo",
+  "subtitulo": "Descubra fatos surpreendentes que poucos sabem",
+  "slides": [
+    {
+      "titulo": "Como melhorar o passe",
+      "texto": "Treine a posição dos pés e use o peito da perna para controlar a bola, aumentando precisão nos passes curtos.",
+      "foto": "football passing drill"
+    },
+    {
+      "titulo": "Posicionamento ideal na rede",
+      "texto": "Fique a dois metros da rede, joelhos levemente flexionados e olhos fixos no atacante para reagir rápido.",
+      "foto": "volleyball net stance"
+    },
+    {
+      "titulo": "Erro comum nos saques",
+      "texto": "Muitos lançam a bola muito alta, perdendo força. Tente lançá‑la na altura dos ombros para mais potência e controle.",
+      "foto": "volleyball serve technique"
+    },
+    {
+      "titulo": "Mito: treinar só com bola",
+      "texto": "Treinar força no core e flexibilidade melhora salto e resistência, não basta apenas chutar ou sacar.",
+      "foto": "athlete core training"
+    },
+    {
+      "titulo": "Dica para leitura de jogo",
+      "texto": "Observe a postura dos adversários; ombros fechados indicam preparação para ataque, enquanto olhos no chão sinalizam defesa.",
+      "foto": "football tactical observation"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e compartilhe com amigos!",
+  "legenda": "⚽️ Já pensou em melhorar seu passe no futebol? Cada detalhe conta! 🚀\n\n🏐 No voleibol, a posição na rede pode mudar o resultado de um ponto. Aprenda a estar no lugar certo.\n\n💡 Evite erros comuns e mitos que limitam seu desempenho. Salve estas dicas e marque quem precisa ver! 👇",
+  "hashtags": [
+    "futebol",
+    "voleibol",
+    "curiosidades",
+    "esporte",
+    "treino",
+    "dicas",
+    "futebolbrasil",
+    "voleibolbrasil",
+    "jogadores",
+    "técnica",
+    "aprendizado",
+    "esportelife"
+  ],
+  "foto_capa": "football volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-07T22:39-03:00",
+  "fotos": {
+    "capa": {
+      "id": 40979502,
+      "busca": "football volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/40979502/pexels-photo-40979502.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "SAMUEL MEIRA",
+      "pagina": "https://www.pexels.com/photo/silhouette-volleyball-action-on-bahia-beach-40979502/"
+    },
+    "slides": [
+      {
+        "id": 38615801,
+        "busca": "football passing drill",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38615801/pexels-photo-38615801.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/dynamic-soccer-match-on-outdoor-field-38615801/"
+      },
+      {
+        "id": 38903485,
+        "busca": "volleyball net stance",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38903485/pexels-photo-38903485.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Rahime Gül",
+        "pagina": "https://www.pexels.com/photo/beach-volleyball-net-overlooking-ocean-38903485/"
+      },
+      {
+        "id": 6180413,
+        "busca": "volleyball serve technique",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6180413/pexels-photo-6180413.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/a-man-playing-volleyball-6180413/"
+      },
+      {
+        "id": 416747,
+        "busca": "athlete core training",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/416747/pexels-photo-416747.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pixabay",
+        "pagina": "https://www.pexels.com/photo/woman-wearing-black-sports-bra-416747/"
+      },
+      {
+        "id": 32205613,
+        "busca": "football tactical observation",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32205613/pexels-photo-32205613.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-coach-leading-outdoor-training-session-32205613/"
+      }
+    ]
+  }
+}
