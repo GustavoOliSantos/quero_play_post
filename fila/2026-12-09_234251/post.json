@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "5 truques para dominar bola e rede",
+  "subtitulo": "Descubra técnicas simples que elevam seu jogo no futebol e no vôlei",
+  "slides": [
+    {
+      "titulo": "Posicionamento defensivo no futebol",
+      "texto": "Mantenha a linha entre o atacante e o gol, reduzindo ângulos de chute e facilitando a marcação.",
+      "foto": "soccer defensive positioning"
+    },
+    {
+      "titulo": "Leitura de saque no vôlei",
+      "texto": "Observe a postura do sacador e a direção da bola; antecipar o saque melhora a recepção e evita erros.",
+      "foto": "volleyball serve receive"
+    },
+    {
+      "titulo": "Passe curto com o peito no futebol",
+      "texto": "Use o peito para controlar bolas rasas, mantendo o corpo aberto e direcionando o passe com o quadril.",
+      "foto": "soccer chest pass"
+    },
+    {
+      "titulo": "Posição dos pés no bloqueio",
+      "texto": "Ao bloquear, posicione os pés alinhados à rede, com um leve salto, garantindo força e equilíbrio.",
+      "foto": "volleyball block feet"
+    },
+    {
+      "titulo": "Transição rápida entre defesa e ataque",
+      "texto": "Após recuperar a bola, procure avançar duas linhas em menos de três segundos para surpreender o adversário.",
+      "foto": "soccer volley transition"
+    }
+  ],
+  "chamada_final": "Salve este post e treine essas dicas agora!",
+  "legenda": "⚽️ Você sabia que pequenos ajustes podem mudar seu desempenho tanto no futebol quanto no vôlei? 💡 Deslize para o lado e descubra 5 dicas práticas que qualquer atleta pode aplicar hoje mesmo.\n\nCada slide traz um conselho direto, fácil de entender e colocar em prática durante os treinos. Aproveite para testar e sentir a diferença nos seus jogos.\n\nCurtiu? Compartilhe com os amigos, deixe seu comentário e siga o perfil para mais curiosidades e técnicas que elevam seu nível nos esportes! 🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "dicasdefutebol",
+    "dicasdevolei",
+    "treinamento",
+    "esporte",
+    "jogadores",
+    "tecnica",
+    "melhorejogo"
+  ],
+  "foto_capa": "soccer volleyball action",
+  "assunto_foto": "Sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-09T23:42-03:00",
+  "fotos": {
+    "capa": {
+      "id": 15551532,
+      "busca": "soccer volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/15551532/pexels-photo-15551532.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Iván Cisneros",
+      "pagina": "https://www.pexels.com/photo/photo-of-people-playing-volleyball-on-the-beach-at-sunset-15551532/"
+    },
+    "slides": [
+      {
+        "id": 30542642,
+        "busca": "soccer defensive positioning",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/30542642/pexels-photo-30542642.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/goalkeeper-training-on-a-sunny-day-outdoors-30542642/"
+      },
+      {
+        "id": 12169087,
+        "busca": "volleyball serve receive",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169087/pexels-photo-12169087.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/man-playing-beach-volleyball-12169087/"
+      },
+      {
+        "id": 38454938,
+        "busca": "soccer chest pass",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38454938/pexels-photo-38454938.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/youth-soccer-match-on-sunny-day-38454938/"
+      },
+      {
+        "id": 6180399,
+        "busca": "volleyball block feet",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6180399/pexels-photo-6180399.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/people-playing-volleyball-6180399/"
+      },
+      {
+        "id": 32797683,
+        "busca": "soccer volley transition",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32797683/pexels-photo-32797683.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Oliver Wagenblatt",
+        "pagina": "https://www.pexels.com/photo/dynamic-action-soccer-kick-on-green-field-32797683/"
+      }
+    ]
+  }
+}
