@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "Aumente sua precisão no chute e saque",
+  "subtitulo": "5 dicas práticas para melhorar seu toque no futebol e voleibol",
+  "slides": [
+    {
+      "titulo": "Aqueça músculos específicos",
+      "texto": "Faça 5 minutos de corrida leve e exercícios de mobilidade para quadríceps, panturrilha e ombros antes de chutar ou sacar.",
+      "foto": "football warm up"
+    },
+    {
+      "titulo": "Posição dos pés correta",
+      "texto": "No futebol, coloque o pé de apoio ao lado da bola; no voleibol, alinhe os pés paralelos à rede para estabilidade.",
+      "foto": "soccer foot stance"
+    },
+    {
+      "titulo": "Contato da bola com firmeza",
+      "texto": "Use a parte interna do pé ao chutar e a palma aberta ao sacar, garantindo contato firme e direção precisa.",
+      "foto": "volleyball hand strike"
+    },
+    {
+      "titulo": "Treine visualização",
+      "texto": "Antes de cada jogada, imagine a trajetória da bola, visualize o alvo e respire fundo para melhorar a concentração.",
+      "foto": "athlete visualizing target"
+    },
+    {
+      "titulo": "Evite erros comuns",
+      "texto": "Não segure a bola com força excessiva, nem levante a cabeça antes do contato; mantenha postura relaxada.",
+      "foto": "common mistake soccer"
+    }
+  ],
+  "chamada_final": "Salve este post, siga e comente sua dica favorita",
+  "legenda": "Quer melhorar seu chute no futebol e seu saque no voleibol? 🚀\nConfira cada dica nos slides: aquecimento, postura dos pés, contato firme, visualização e erros a evitar.\nDeslize para o lado e teste as técnicas na próxima partida. 💪\nMarque alguém que vai curtir essas dicas e não esqueça de salvar!",
+  "hashtags": [
+    "futebol",
+    "voleibol",
+    "dicasdeesporte",
+    "chuteperfeito",
+    "saqueperfeito",
+    "treino",
+    "futebolbrasileiro",
+    "voleibolbrasil",
+    "esporte",
+    "performance",
+    "futeboldicas",
+    "voleiboldicas"
+  ],
+  "foto_capa": "football volleyball training",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-11T02:36-03:00",
+  "fotos": {
+    "capa": {
+      "id": 37391231,
+      "busca": "football volleyball training",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/37391231/pexels-photo-37391231.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Franco Monsalvo",
+      "pagina": "https://www.pexels.com/photo/goalkeeper-training-with-soccer-ball-37391231/"
+    },
+    "slides": [
+      {
+        "id": 38615717,
+        "busca": "football warm up",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38615717/pexels-photo-38615717.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/football-player-preparing-for-a-throw-in-38615717/"
+      },
+      {
+        "id": 19834317,
+        "busca": "soccer foot stance",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/19834317/pexels-photo-19834317.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Victor Chijioke",
+        "pagina": "https://www.pexels.com/photo/legs-of-soccer-player-19834317/"
+      },
+      {
+        "id": 12169085,
+        "busca": "volleyball hand strike",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169085/pexels-photo-12169085.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/man-and-woman-shaking-hands-before-a-volleyball-game-12169085/"
+      },
+      {
+        "id": 6540727,
+        "busca": "athlete visualizing target",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6540727/pexels-photo-6540727.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/man-pulling-arrows-from-archery-target-board-6540727/"
+      },
+      {
+        "id": 6478369,
+        "busca": "common mistake soccer",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6478369/pexels-photo-6478369.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Omar Ramadan",
+        "pagina": "https://www.pexels.com/photo/football-player-standing-in-field-during-training-6478369/"
+      }
+    ]
+  }
+}
