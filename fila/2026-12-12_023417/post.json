@@ -1,0 +1,103 @@
+{
+  "tema": "areia",
+  "titulo": "5 dicas para passes perfeitos no futebol e vôlei",
+  "subtitulo": "Aprenda técnicas simples e evite erros comuns para acertar a bola sempre",
+  "slides": [
+    {
+      "titulo": "Postura correta ao passar",
+      "texto": "Mantenha o tronco ereto, ombros alinhados e pés na largura dos ombros. Essa base garante equilíbrio e força direcionada ao ponto de contato.",
+      "foto": "football passing stance"
+    },
+    {
+      "titulo": "Ponto de contato da bola",
+      "texto": "Use a parte interna do pé para chutar no futebol e os dedos firmes no vôlei. O contato deve ser central para evitar desvios.",
+      "foto": "volleyball hand contact"
+    },
+    {
+      "titulo": "Olhe antes de tocar",
+      "texto": "Direcione o olhar para o alvo antes do movimento. No futebol, visualize o companheiro; no vôlei, fixe a posição da quadra ou da rede.",
+      "foto": "player aiming target"
+    },
+    {
+      "titulo": "Treine com rotinas curtas",
+      "texto": "Dedique 10 minutos diários a passes curtos, aumentando gradualmente a distância. Varie entre futebol e vôlei para transferir a sensação de toque.",
+      "foto": "training drills sports"
+    },
+    {
+      "titulo": "Erros que atrasam a precisão",
+      "texto": "Não levante a perna muito rápido, evite olhar para a bola e não segure o salto no vôlei. Corrija cada ponto separadamente.",
+      "foto": "mistake passing foot"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e treine hoje mesmo!",
+  "legenda": "⚽️ Quer acertar a bola como um profissional? No futebol e no vôlei a precisão começa nos detalhes. \n\nDeslize para o lado e descubra 5 passos simples que vão transformar seus passes. Cada slide traz uma dica prática que você pode aplicar já nos treinos. \n\nCurtiu? Salve, compartilhe e marque alguém que precisa melhorar a precisão nos jogos! 🚀",
+  "hashtags": [
+    "curiosidadesfutebol",
+    "curiosidadesvoleibol",
+    "futeboldicas",
+    "voleiboldicas",
+    "esporte",
+    "brasil",
+    "sporttips",
+    "passprecision",
+    "trainingtips",
+    "futebol",
+    "voleibol"
+  ],
+  "foto_capa": "football volleyball precision",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-12T02:34-03:00",
+  "fotos": {
+    "capa": {
+      "id": 39676593,
+      "busca": "football volleyball precision",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/39676593/pexels-photo-39676593.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Mukhtar Shuaib Mukhtar",
+      "pagina": "https://www.pexels.com/photo/closeup-of-football-on-green-field-39676593/"
+    },
+    "slides": [
+      {
+        "id": 38615733,
+        "busca": "football passing stance",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38615733/pexels-photo-38615733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/young-soccer-player-practicing-on-field-38615733/"
+      },
+      {
+        "id": 12169113,
+        "busca": "volleyball hand contact",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169113/pexels-photo-12169113.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/men-clasping-hands-and-playing-beach-volleyball-12169113/"
+      },
+      {
+        "id": 31107749,
+        "busca": "player aiming target",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/31107749/pexels-photo-31107749.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Newman Photographs",
+        "pagina": "https://www.pexels.com/photo/indoor-archery-tag-game-with-players-aiming-31107749/"
+      },
+      {
+        "id": 7188095,
+        "busca": "training drills sports",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/7188095/pexels-photo-7188095.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/man-in-blue-sneakers-playing-football-7188095/"
+      },
+      {
+        "id": 32091085,
+        "busca": "mistake passing foot",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32091085/pexels-photo-32091085.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Ivan Marenco",
+        "pagina": "https://www.pexels.com/photo/blurred-motion-of-pedestrians-at-night-32091085/"
+      }
+    ]
+  }
+}
