@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "Como melhorar seu saque no futebol e vôlei",
+  "subtitulo": "Passo a passo de técnicas simples que aumentam precisão e potência nos dois esportes",
+  "slides": [
+    {
+      "titulo": "Postura correta para o saque",
+      "texto": "Mantenha o tronco levemente inclinado, pés na largura dos ombros e ombros alinhados com a direção da bola. Essa base garante equilíbrio e controle.",
+      "foto": "football player kicking"
+    },
+    {
+      "titulo": "Ponto de contato ideal",
+      "texto": "No futebol, acerte a bola no meio do peito; no vôlei, toque a bola na altura dos ombros, usando a palma aberta.",
+      "foto": "volleyball hand hit"
+    },
+    {
+      "titulo": "Ritmo e força controlados",
+      "texto": "Comece com um movimento suave, aumente gradualmente a velocidade e solte a bola no ápice do impulso para maximizar potência sem perder precisão.",
+      "foto": "football kicking motion"
+    },
+    {
+      "titulo": "Erros comuns a evitar",
+      "texto": "Não segure a bola por muito tempo, evite olhar para o chão e não use apenas a força bruta; a técnica é fundamental.",
+      "foto": "volleyball error serve"
+    },
+    {
+      "titulo": "Treino diário de 10 minutos",
+      "texto": "Dedique 2 minutos para cada fase – postura, contato, ritmo – repetindo 10 saques perfeitos. Consistência traz melhoria rápida.",
+      "foto": "football practice drills"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e pratique hoje mesmo!",
+  "legenda": "Quer melhorar seu saque no futebol e no vôlei? 🚀 Descubra técnicas simples que fazem a diferença no campo e na quadra.\n\nDeslize para o lado e acompanhe cada passo, da postura ao treino diário. Cada dica foi pensada para você aplicar agora mesmo.\n\nCurtiu? Deixe seu comentário, marque quem vai treinar com você e não esqueça de salvar para consultar depois! 💪",
+  "hashtags": [
+    "futebol",
+    "voleibol",
+    "saques",
+    "dicasdesportivas",
+    "treino",
+    "curiosidades",
+    "técnica",
+    "futeboldecampo",
+    "volei",
+    "esporte",
+    "aprendizado",
+    "performance"
+  ],
+  "foto_capa": "football volleyball serve",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-13T01:09-03:00",
+  "fotos": {
+    "capa": {
+      "id": 6203677,
+      "busca": "football volleyball serve",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/6203677/pexels-photo-6203677.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Pavel Danilyuk",
+      "pagina": "https://www.pexels.com/photo/woman-in-gray-shirt-holding-blue-and-yellow-ball-6203677/"
+    },
+    "slides": [
+      {
+        "id": 9405210,
+        "busca": "football player kicking",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/9405210/pexels-photo-9405210.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Omar Ramadan",
+        "pagina": "https://www.pexels.com/photo/man-in-black-and-yellow-jersey-shirt-playing-soccer-9405210/"
+      },
+      {
+        "id": 6180414,
+        "busca": "volleyball hand hit",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6180414/pexels-photo-6180414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/a-man-playing-volleyball-6180414/"
+      },
+      {
+        "id": 38455326,
+        "busca": "football kicking motion",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38455326/pexels-photo-38455326.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/young-soccer-player-kicking-ball-in-action-38455326/"
+      },
+      {
+        "id": 6203584,
+        "busca": "volleyball error serve",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203584/pexels-photo-6203584.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/people-playing-a-sport-6203584/"
+      },
+      {
+        "id": 32101190,
+        "busca": "football practice drills",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32101190/pexels-photo-32101190.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/young-footballer-kicking-ball-during-practice-32101190/"
+      }
+    ]
+  }
+}
