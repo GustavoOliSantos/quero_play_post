@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Descubra fatos surpreendentes do futebol e vôlei",
+  "subtitulo": "5 curiosidades que você não sabia sobre duas paixões nacionais",
+  "slides": [
+    {
+      "titulo": "Posicionamento que acelera a bola",
+      "texto": "Na hora do passe, ficar ligeiramente aberto para o lado da corrida aumenta a velocidade da bola em até 15%.",
+      "foto": "soccer passing angle"
+    },
+    {
+      "titulo": "Saque com efeito na rede",
+      "texto": "Aplicar o toque lateral ao volante gera rotação lateral, dificultando a recepção e aumentando a chance de ponto direto.",
+      "foto": "volleyball spin serve"
+    },
+    {
+      "titulo": "Número 10: tradição e magia",
+      "texto": "O camisa 10 costuma ser o criador de jogadas porque costuma ocupar a posição de meio-campo avançado, controlando ritmo e passes decisivos.",
+      "foto": "soccer number ten"
+    },
+    {
+      "titulo": "Bloqueio versus defesa no voleibol",
+      "texto": "No bloqueio, os braços ficam retos para impedir a bola; na defesa, as mãos se curvam para direcionar o ataque ao campo adversário.",
+      "foto": "volleyball block action"
+    },
+    {
+      "titulo": "Lendo o movimento dos adversários",
+      "texto": "Observe a posição dos pés e a inclinação do tronco; esses sinais antecipam passes ou ataques, permitindo reagir um passo antes.",
+      "foto": "soccer player reading opponent"
+    }
+  ],
+  "chamada_final": "Salve este post e compartilhe com amigos!",
+  "legenda": "Você sabia que pequenos detalhes podem mudar o ritmo de um jogo? ⚽🏐\nDeslize para descobrir curiosidades que vão melhorar sua visão em campo e na quadra.\nCurtiu? Deixe seu comentário, siga a página e salve para consultar depois! 📲",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "esporte",
+    "dicas",
+    "aprendizado",
+    "passatempos",
+    "futebolbrasileiro",
+    "voleibolbrasil",
+    "esporteeducativo"
+  ],
+  "foto_capa": "football and volleyball collage",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-14T00:33-03:00",
+  "fotos": {
+    "capa": {
+      "id": 29468847,
+      "busca": "football and volleyball collage",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/29468847/pexels-photo-29468847.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Anh Lee",
+      "pagina": "https://www.pexels.com/photo/smiling-man-holding-volleyball-outdoors-29468847/"
+    },
+    "slides": [
+      {
+        "id": 31543221,
+        "busca": "soccer passing angle",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/31543221/pexels-photo-31543221.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/exciting-soccer-match-action-on-the-field-31543221/"
+      },
+      {
+        "id": 16583044,
+        "busca": "football and volleyball collage",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/16583044/pexels-photo-16583044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Guilherme Stecanella",
+        "pagina": "https://www.pexels.com/photo/top-view-of-an-outdoor-court-16583044/"
+      },
+      {
+        "id": 6693115,
+        "busca": "soccer number ten",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6693115/pexels-photo-6693115.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Jonathan Borba",
+        "pagina": "https://www.pexels.com/photo/a-man-wearing-a-football-kit-on-a-street-6693115/"
+      },
+      {
+        "id": 17570645,
+        "busca": "volleyball block action",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/17570645/pexels-photo-17570645.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Tom Fisk",
+        "pagina": "https://www.pexels.com/photo/girls-playing-in-a-volleyball-match-17570645/"
+      },
+      {
+        "id": 32285231,
+        "busca": "soccer player reading opponent",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32285231/pexels-photo-32285231.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/intense-soccer-match-with-two-competing-players-32285231/"
+      }
+    ]
+  }
+}
