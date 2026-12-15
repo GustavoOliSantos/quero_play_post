@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Aumente a precisão dos seus passes",
+  "subtitulo": "5 dicas práticas para futebol e vôlei sem erro",
+  "slides": [
+    {
+      "titulo": "Posicione os pés corretamente",
+      "texto": "Mantenha os pés afastados na largura dos ombros, joelhos levemente flexionados e o peso distribuído para melhorar o controle da bola",
+      "foto": "football player foot position"
+    },
+    {
+      "titulo": "Contato da bola com a superfície",
+      "texto": "Use a parte interna do pé ou as mãos firmes, mantendo a superfície de contato plana para direcionar a bola com mais precisão",
+      "foto": "volleyball hand contact"
+    },
+    {
+      "titulo": "Treine alvos curtos",
+      "texto": "Monte um alvo pequeno na parede ou na rede e pratique passes curtos, focando na consistência e na velocidade de entrega",
+      "foto": "football target practice"
+    },
+    {
+      "titulo": "Evite o erro de olhar",
+      "texto": "Não levante a cabeça ao passar; mantenha o olhar no ponto de contato para garantir direção correta da bola",
+      "foto": "volleyball player focus"
+    },
+    {
+      "titulo": "Pratique 10 minutos diários",
+      "texto": "Reserve apenas dez minutos por dia para repetições rápidas de passes; a regularidade transforma a técnica em hábito",
+      "foto": "football training routine"
+    }
+  ],
+  "chamada_final": "Salve este post e treine hoje mesmo!",
+  "legenda": "Quer melhorar seus passes no futebol e no vôlei? 🚀 Descubra 5 passos simples que vão transformar sua precisão.\nCada slide traz uma dica prática que você pode aplicar agora, seja na quadra ou no campo. 📋\nArraste para o lado, experimente as técnicas e conte nos comentários como foi seu progresso! 🎯 Não esqueça de salvar e seguir para mais curiosidades.",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "passesprecisos",
+    "treinos",
+    "dicasdeesporte",
+    "futebolbrasil",
+    "voleiBrasil",
+    "melhorarskills",
+    "esportes",
+    "curiosidadesdesportivas"
+  ],
+  "foto_capa": "football volleyball passing",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-15T06:51-03:00",
+  "fotos": {
+    "capa": {
+      "id": 31928086,
+      "busca": "football volleyball passing",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/31928086/pexels-photo-31928086.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Avneet Kaur",
+      "pagina": "https://www.pexels.com/photo/beach-volleyball-game-with-scenic-mountain-view-31928086/"
+    },
+    "slides": [
+      {
+        "id": 3621124,
+        "busca": "football player foot position",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/3621124/pexels-photo-3621124.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "R F",
+        "pagina": "https://www.pexels.com/photo/woman-in-black-shorts-and-white-socks-stretching-her-leg-3621124/"
+      },
+      {
+        "id": 6203706,
+        "busca": "volleyball hand contact",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203706/pexels-photo-6203706.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/players-tapping-hands-6203706/"
+      },
+      {
+        "id": 34135632,
+        "busca": "football target practice",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/34135632/pexels-photo-34135632.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mike Norris",
+        "pagina": "https://www.pexels.com/photo/football-team-pre-match-warmup-in-england-34135632/"
+      },
+      {
+        "id": 38803235,
+        "busca": "volleyball player focus",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38803235/pexels-photo-38803235.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Miguel Guerra",
+        "pagina": "https://www.pexels.com/photo/female-volleyball-player-on-indoor-court-cheering-38803235/"
+      },
+      {
+        "id": 37926221,
+        "busca": "football training routine",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/37926221/pexels-photo-37926221.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/football-player-practicing-on-sunny-day-37926221/"
+      }
+    ]
+  }
+}
