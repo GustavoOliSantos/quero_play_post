@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "5 segredos que unem futebol e vôlei",
+  "subtitulo": "Descubra curiosidades práticas para melhorar seu jogo nos dois esportes",
+  "slides": [
+    {
+      "titulo": "Controle de toque com voleibol",
+      "texto": "Passe a bola de voleibol com os pés; o peso menor força maior precisão e melhora o toque na bola de futebol.",
+      "foto": "volleyball foot control"
+    },
+    {
+      "titulo": "Aquecimento de salto na rede",
+      "texto": "Faça saltos curtos tocando a rede; desenvolve explosão útil tanto para bloqueio no voleibol quanto para cabeceio no futebol.",
+      "foto": "volleyball net jump"
+    },
+    {
+      "titulo": "Visão periférica combinada",
+      "texto": "Posicione bolas de futebol e voleibol nas laterais; treine reconhecer movimentos sem olhar diretamente, aumenta percepção no campo e na quadra.",
+      "foto": "football volleyball peripheral"
+    },
+    {
+      "titulo": "Alongamento de ombros e pernas",
+      "texto": "Após jogos, faça alongamento de ombros (para saque) e quadríceps (para chutes); reduz lesões e acelera a recuperação.",
+      "foto": "athlete stretching shoulders"
+    },
+    {
+      "titulo": "Mito do salto exclusivo",
+      "texto": "No futebol, cabeceios também exigem salto; treinar com a caixa de salto do voleibol melhora seu jogo aéreo.",
+      "foto": "volleyball jump myth"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e compartilhe com amigos",
+  "legenda": "Você sabia que a bola de voleibol pode ser sua aliada no controle de toque no futebol? 🤔\n\nDescubra como combinar treinos de salto, visão periférica e alongamento para melhorar o desempenho nos dois esportes. 🚀\n\nDeslize para o lado e aprenda cada dica. Curta, comente qual técnica você vai testar e siga para mais curiosidades! 👍",
+  "hashtags": [
+    "futebol",
+    "voleibol",
+    "curiosidadesesportivas",
+    "treinoscros",
+    "dicasdesportivas",
+    "esporte",
+    "performance",
+    "futebolvolei",
+    "aprendizado",
+    "atleta"
+  ],
+  "foto_capa": "football volleyball combo",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-16T17:55-03:00",
+  "fotos": {
+    "capa": {
+      "id": 10350364,
+      "busca": "football volleyball combo",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/10350364/pexels-photo-10350364.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "cottonbro studio",
+      "pagina": "https://www.pexels.com/photo/person-holding-a-ball-behind-a-net-10350364/"
+    },
+    "slides": [
+      {
+        "id": 36681467,
+        "busca": "volleyball foot control",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/36681467/pexels-photo-36681467.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Thang Nguyen",
+        "pagina": "https://www.pexels.com/photo/dynamic-foot-volleyball-game-in-action-36681467/"
+      },
+      {
+        "id": 36681474,
+        "busca": "volleyball net jump",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/36681474/pexels-photo-36681474.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Thang Nguyen",
+        "pagina": "https://www.pexels.com/photo/dynamic-sepak-takraw-match-in-urban-setting-36681474/"
+      },
+      {
+        "id": 27798269,
+        "busca": "football volleyball peripheral",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/27798269/pexels-photo-27798269.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "TBD Tuyên",
+        "pagina": "https://www.pexels.com/photo/volleyball-27798269/"
+      },
+      {
+        "id": 7187850,
+        "busca": "athlete stretching shoulders",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/7187850/pexels-photo-7187850.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/a-man-doing-stretching-7187850/"
+      },
+      {
+        "id": 6180395,
+        "busca": "volleyball jump myth",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6180395/pexels-photo-6180395.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/a-woman-playing-volleyball-6180395/"
+      }
+    ]
+  }
+}
