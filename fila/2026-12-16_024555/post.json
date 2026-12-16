@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "Descubra segredos dos craques",
+  "subtitulo": "Pequenos detalhes que mudam jogos e treinamentos",
+  "slides": [
+    {
+      "titulo": "Como melhorar o passe",
+      "texto": "Posicione o pé ao lado da bola e use a parte interna do pé para controlar a direção.",
+      "foto": "soccer passing drill"
+    },
+    {
+      "titulo": "Treino de saque rápido",
+      "texto": "Pratique o saque com salto curto e lançamento direto, focando na força dos quadríceps para ganhar velocidade.",
+      "foto": "volleyball serve practice"
+    },
+    {
+      "titulo": "Defesa de bloqueio eficiente",
+      "texto": "Mantenha os braços alinhados com a rede e antecipe o ataque do adversário usando a leitura da bola.",
+      "foto": "volleyball block technique"
+    },
+    {
+      "titulo": "Posicionamento no contra-ataque",
+      "texto": "Corra para o espaço livre entre linhas, recebendo passes curtos e avançando rapidamente antes da defesa se organizar.",
+      "foto": "soccer counter attack"
+    },
+    {
+      "titulo": "Recuperação pós-jogo",
+      "texto": "Faça alongamento leve, hidratação e consumo de proteína dentro de 30 minutos para acelerar a recuperação muscular.",
+      "foto": "athlete recovery stretch"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e treine como um profissional",
+  "legenda": "Você sabia que pequenos ajustes podem transformar seu desempenho no campo ou na quadra? 🤔\n\nDeslize para o lado e descubra dicas práticas que você pode aplicar hoje mesmo nos treinos. Cada slide traz uma técnica simples e eficaz.\n\nCurtiu? Deixe seu comentário, marque um amigo que precisa dessas dicas e siga o perfil para mais curiosidades esportivas! 🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "dicasesportivas",
+    "treinos",
+    "futeboldicas",
+    "voleibol",
+    "esporte",
+    "performance",
+    "treinamento",
+    "esportebrasil",
+    "jogadordeponta"
+  ],
+  "foto_capa": "soccer volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-16T02:45-03:00",
+  "fotos": {
+    "capa": {
+      "id": 30155568,
+      "busca": "soccer volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/30155568/pexels-photo-30155568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Matej Bizjak",
+      "pagina": "https://www.pexels.com/photo/beach-volleyball-action-in-koper-slovenia-30155568/"
+    },
+    "slides": [
+      {
+        "id": 38616218,
+        "busca": "soccer passing drill",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38616218/pexels-photo-38616218.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-players-practicing-on-green-field-outdoors-38616218/"
+      },
+      {
+        "id": 29468799,
+        "busca": "volleyball serve practice",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/29468799/pexels-photo-29468799.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Anh Lee",
+        "pagina": "https://www.pexels.com/photo/women-s-volleyball-game-in-hanoi-vietnam-29468799/"
+      },
+      {
+        "id": 6203521,
+        "busca": "volleyball block technique",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203521/pexels-photo-6203521.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/people-playing-volleyball-6203521/"
+      },
+      {
+        "id": 39876183,
+        "busca": "soccer counter attack",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/39876183/pexels-photo-39876183.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mateo Franciosi",
+        "pagina": "https://www.pexels.com/photo/intense-soccer-match-action-shot-39876183/"
+      },
+      {
+        "id": 32444947,
+        "busca": "athlete recovery stretch",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32444947/pexels-photo-32444947.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Anil  Sharma",
+        "pagina": "https://www.pexels.com/photo/young-woman-practicing-yoga-outdoors-on-grass-32444947/"
+      }
+    ]
+  }
+}
