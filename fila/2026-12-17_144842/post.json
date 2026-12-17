@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "5 fatos que poucos sabem",
+  "subtitulo": "Descubra detalhes incríveis do futebol e do vôlei em poucos segundos",
+  "slides": [
+    {
+      "titulo": "Evolução da bola de futebol",
+      "texto": "Do couro costurado ao sintético, cada mudança impactou velocidade e controle em campo.",
+      "foto": "football evolution ball"
+    },
+    {
+      "titulo": "Posição ideal no saque de vôlei",
+      "texto": "Saque alto e central aumenta acertos; alinhe braço ao tronco e lance na altura do peito.",
+      "foto": "volleyball serve technique"
+    },
+    {
+      "titulo": "Número 10 no futebol",
+      "texto": "Originalmente criador de jogadas, hoje simboliza criatividade, mas qualquer camisa pode ser icônica.",
+      "foto": "football jersey number ten"
+    },
+    {
+      "titulo": "Explosão no bloqueio do vôlei",
+      "texto": "Pliometria eleva altura do bloqueio em até 15 cm, tornando a defesa mais efetiva.",
+      "foto": "volleyball jump block"
+    },
+    {
+      "titulo": "Origem do tempo extra no futebol",
+      "texto": "Criado nos anos 70 para desempates; hoje são duas metades de cinco minutos com regras específicas.",
+      "foto": "football extra time"
+    }
+  ],
+  "chamada_final": "Salve este post e compartilhe com amigos fãs!",
+  "legenda": "Você sabia que a bola de futebol mudou tanto ao longo dos anos? 🤔 Cada detalhe influencia o jogo. \n\nNo vôlei, a posição do saque pode ser a diferença entre ponto e erro. Experimente a dica e sinta a melhora! 🏐 \n\nCurioso sobre o número 10 ou o tempo extra? Cada fato traz uma história que poucos contam. \n\nDeslize para descobrir tudo e não esqueça de salvar para rever depois! 🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "esporte",
+    "dicas",
+    "brasil",
+    "soccer",
+    "volleyball",
+    "sportstips",
+    "footballfacts"
+  ],
+  "foto_capa": "football volleyball collage",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-17T14:48-03:00",
+  "fotos": {
+    "capa": {
+      "id": 31220281,
+      "busca": "football volleyball collage",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/31220281/pexels-photo-31220281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Mitchel  Onwuchuruba",
+      "pagina": "https://www.pexels.com/photo/energetic-youth-playing-volleyball-at-school-31220281/"
+    },
+    "slides": [
+      {
+        "id": 32285126,
+        "busca": "football evolution ball",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32285126/pexels-photo-32285126.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/youth-football-players-training-outdoors-32285126/"
+      },
+      {
+        "id": 6180430,
+        "busca": "football volleyball collage",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6180430/pexels-photo-6180430.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/people-standing-in-front-of-a-volleyball-net-at-the-beach-6180430/"
+      },
+      {
+        "id": 10475539,
+        "busca": "football jersey number ten",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/10475539/pexels-photo-10475539.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Martin Boháč",
+        "pagina": "https://www.pexels.com/photo/back-view-of-a-boy-wearing-a-jersey-10475539/"
+      },
+      {
+        "id": 6203567,
+        "busca": "volleyball jump block",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203567/pexels-photo-6203567.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/team-of-volleyball-players-practicing-on-the-court-6203567/"
+      },
+      {
+        "id": 8840820,
+        "busca": "football extra time",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/8840820/pexels-photo-8840820.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Wallace Chuck",
+        "pagina": "https://www.pexels.com/photo/a-brown-football-on-the-grass-8840820/"
+      }
+    ]
+  }
+}
