@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "5 segredos de posicionamento que mudam o jogo",
+  "subtitulo": "Descubra como melhorar sua leitura de jogo e evitar erros comuns em campo e quadra",
+  "slides": [
+    {
+      "titulo": "Leia a corrida do atacante",
+      "texto": "Observe o pé de apoio e a direção do olhar; antecipar a trajetória permite interceptar passes com mais segurança.",
+      "foto": "football forward run"
+    },
+    {
+      "titulo": "Posicione a linha de fundo",
+      "texto": "Mantenha a linha de fundo alinhada ao centro da quadra; isso reduz ângulos de ataque do adversário.",
+      "foto": "volleyball backline position"
+    },
+    {
+      "titulo": "Evite o erro de marcação fixa",
+      "texto": "Não fique estático; ajuste sua posição conforme o movimento da bola e do oponente para cobrir melhor os espaços.",
+      "foto": "defensive footwork soccer"
+    },
+    {
+      "titulo": "Mito: altura garante saque forte",
+      "texto": "Força vem da técnica e do impulso do tronco, não apenas da altura; treine o braço e o salto coordenado.",
+      "foto": "volleyball jump serve"
+    },
+    {
+      "titulo": "Pressão na transição rápida",
+      "texto": "Ao recuperar a bola, avance dois passos antes de receber; isso cria opções de passe imediato e surpreende o adversário.",
+      "foto": "football transition press"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e compartilhe com a galera!",
+  "legenda": "Você sabia que pequenos ajustes de posicionamento podem transformar seu desempenho? 📈\n\nNeste carrossel, mostro cinco dicas práticas para futebol e vôlei, fáceis de aplicar no treino e nos jogos. Deslize para o lado e descubra cada truque.\n\nComente qual dica você já usa ou qual quer testar primeiro! 🚀\n\nNão esqueça de salvar e seguir para mais curiosidades do mundo esportivo.",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "taticas",
+    "posicionamento",
+    "esporte",
+    "dicaspraticas",
+    "treinamento",
+    "curiosidades",
+    "jogo",
+    "performance"
+  ],
+  "foto_capa": "football volleyball tactics",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-18T14:33-03:00",
+  "fotos": {
+    "capa": {
+      "id": 30314825,
+      "busca": "football volleyball tactics",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/30314825/pexels-photo-30314825.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Ali Bensoula",
+      "pagina": "https://www.pexels.com/photo/soccer-coach-giving-tactical-instructions-outdoors-30314825/"
+    },
+    "slides": [
+      {
+        "id": 41007303,
+        "busca": "football forward run",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/41007303/pexels-photo-41007303.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mateo Franciosi",
+        "pagina": "https://www.pexels.com/photo/dynamic-soccer-match-on-sunny-day-41007303/"
+      },
+      {
+        "id": 28332450,
+        "busca": "volleyball backline position",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/28332450/pexels-photo-28332450.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "João Godoy",
+        "pagina": "https://www.pexels.com/photo/a-woman-is-standing-in-front-of-a-volleyball-net-28332450/"
+      },
+      {
+        "id": 29388518,
+        "busca": "defensive footwork soccer",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/29388518/pexels-photo-29388518.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/soccer-player-in-action-on-outdoor-field-29388518/"
+      },
+      {
+        "id": 38616279,
+        "busca": "football volleyball tactics",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38616279/pexels-photo-38616279.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/intense-soccer-match-action-on-field-38616279/"
+      },
+      {
+        "id": 12239377,
+        "busca": "football transition press",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12239377/pexels-photo-12239377.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Omar Ramadan",
+        "pagina": "https://www.pexels.com/photo/men-playing-football-12239377/"
+      }
+    ]
+  }
+}
