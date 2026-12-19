@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "Domine finalizações e bloqueios",
+  "subtitulo": "5 dicas práticas para brilhar no futebol e no vôlei",
+  "slides": [
+    {
+      "titulo": "Posicionamento do atacante",
+      "texto": "Fique entre o zagueiro e o goleiro, criando ângulo aberto para o chute.",
+      "foto": "soccer striker positioning"
+    },
+    {
+      "titulo": "Escolha o pé forte",
+      "texto": "Use o pé dominante para gerar mais potência e controle no chute, especialmente de fora da área.",
+      "foto": "soccer foot power"
+    },
+    {
+      "titulo": "Tempo de contato",
+      "texto": "Toque a bola no ponto mais alto para maximizar força e evitar bloqueios da defesa.",
+      "foto": "soccer ball contact"
+    },
+    {
+      "titulo": "Bloqueio no vôlei",
+      "texto": "Eleve as mãos, alinhe os ombros com a rede e mergulhe na hora exata para fechar a bola.",
+      "foto": "volleyball block technique"
+    },
+    {
+      "titulo": "Erros comuns",
+      "texto": "Evite chutar com o peito da perna e não levante a cabeça antes de acertar a bola.",
+      "foto": "soccer mistake foot"
+    }
+  ],
+  "chamada_final": "Salve este post e pratique hoje mesmo!",
+  "legenda": "Você sabia que pequenos ajustes podem transformar um chute ou bloqueio? 🏆\nConfira cada dica nos slides e teste no próximo treino. Cada detalhe conta para fazer a diferença em campo ou quadra. ⚽🏐\nCurtiu? 👉 Arraste para o lado, salve e marque um amigo que precisa melhorar. Não esqueça de seguir para mais curiosidades! 🚀",
+  "hashtags": [
+    "futebol",
+    "voleibol",
+    "curiosidades",
+    "esportes",
+    "dicas",
+    "treino",
+    "gol",
+    "bloqueio",
+    "futebolbrasileiro",
+    "voleibolbrasil",
+    "esporte",
+    "performance"
+  ],
+  "foto_capa": "soccer volley action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-19T13:48-03:00",
+  "fotos": {
+    "capa": {
+      "id": 38881871,
+      "busca": "soccer volley action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/38881871/pexels-photo-38881871.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Mateo Franciosi",
+      "pagina": "https://www.pexels.com/photo/intense-soccer-match-on-sunny-day-38881871/"
+    },
+    "slides": [
+      {
+        "id": 39876190,
+        "busca": "soccer striker positioning",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/39876190/pexels-photo-39876190.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mateo Franciosi",
+        "pagina": "https://www.pexels.com/photo/dynamic-soccer-kick-on-green-field-with-crowd-39876190/"
+      },
+      {
+        "id": 29873485,
+        "busca": "soccer foot power",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/29873485/pexels-photo-29873485.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mustafa  Fatemi",
+        "pagina": "https://www.pexels.com/photo/close-up-soccer-action-on-green-field-29873485/"
+      },
+      {
+        "id": 16543166,
+        "busca": "soccer ball contact",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/16543166/pexels-photo-16543166.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Володимир Король",
+        "pagina": "https://www.pexels.com/photo/football-ball-in-row-16543166/"
+      },
+      {
+        "id": 31044924,
+        "busca": "volleyball block technique",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/31044924/pexels-photo-31044924.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/exciting-indoor-volleyball-match-with-team-action-31044924/"
+      },
+      {
+        "id": 5247207,
+        "busca": "soccer mistake foot",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/5247207/pexels-photo-5247207.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Thirdman",
+        "pagina": "https://www.pexels.com/photo/man-in-blue-jersey-shirt-playing-soccer-5247207/"
+      }
+    ]
+  }
+}
