@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Eleve seu jogo em 5 passos",
+  "subtitulo": "Aprenda truques simples para passes precisos e saques poderosos",
+  "slides": [
+    {
+      "titulo": "Posicionamento dos pés",
+      "texto": "Mantenha os pés paralelos ao solo, separados na largura dos ombros, e aponte-os para a direção do alvo, garantindo estabilidade e controle ao receber ou chutar a bola.",
+      "foto": "soccer foot positioning"
+    },
+    {
+      "titulo": "Olho na bola",
+      "texto": "Foque a visão no centro da bola desde o início do movimento, evitando olhar para o companheiro. Isso melhora a precisão do passe e do saque.",
+      "foto": "volleyball focus ball"
+    },
+    {
+      "titulo": "Comunicação constante",
+      "texto": "Use chamadas curtas como ‘cuidado’ ou ‘agora’ para coordenar movimentos. A comunicação reduz erros de colisão e aumenta a eficácia dos passes.",
+      "foto": "team communication sport"
+    },
+    {
+      "titulo": "Toque leve no saque",
+      "texto": "Ao servir, toque a bola com a ponta dos dedos, não com a palma, gerando maior velocidade e controle, ideal para voleibol e futebol.",
+      "foto": "volleyball serve hand"
+    },
+    {
+      "titulo": "Respiração sincronizada",
+      "texto": "Inspire antes de executar o movimento e expire ao contato. A respiração controlada mantém o ritmo e evita tensão nos músculos.",
+      "foto": "athlete breathing action"
+    }
+  ],
+  "chamada_final": "Salve este post e pratique hoje mesmo!",
+  "legenda": "Quer melhorar seus passes e saques no futebol e no vôlei? Descubra 5 dicas simples que vão transformar seu jogo. ⚽️🏐\n\nCada slide traz um passo prático, fácil de aplicar na quadra ou no campo. Basta seguir e praticar.\n\nDeslize para o lado, experimente e compartilhe seus resultados nos comentários. Não esqueça de salvar e seguir para mais curiosidades!",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "dicasdeesporte",
+    "passes",
+    "saques",
+    "treinamento",
+    "curiosidades",
+    "esporte",
+    "melhorejogo",
+    "praticasportiva"
+  ],
+  "foto_capa": "soccer volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-20T14:04-03:00",
+  "fotos": {
+    "capa": {
+      "id": 31928087,
+      "busca": "soccer volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/31928087/pexels-photo-31928087.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Avneet Kaur",
+      "pagina": "https://www.pexels.com/photo/black-and-white-beach-volleyball-game-31928087/"
+    },
+    "slides": [
+      {
+        "id": 37756656,
+        "busca": "soccer foot positioning",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/37756656/pexels-photo-37756656.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Bennett Iwanski",
+        "pagina": "https://www.pexels.com/photo/soccer-player-kicking-ball-during-corner-kick-37756656/"
+      },
+      {
+        "id": 6203512,
+        "busca": "volleyball focus ball",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203512/pexels-photo-6203512.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/volleyball-player-training-on-the-court-6203512/"
+      },
+      {
+        "id": 1627960,
+        "busca": "team communication sport",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/1627960/pexels-photo-1627960.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Julius Holstein",
+        "pagina": "https://www.pexels.com/photo/group-of-people-doing-a-group-hug-1627960/"
+      },
+      {
+        "id": 36681496,
+        "busca": "soccer volleyball action",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/36681496/pexels-photo-36681496.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Thang Nguyen",
+        "pagina": "https://www.pexels.com/photo/dynamic-sepak-takraw-match-in-urban-setting-36681496/"
+      },
+      {
+        "id": 18353140,
+        "busca": "athlete breathing action",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/18353140/pexels-photo-18353140.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Erika  Reyes",
+        "pagina": "https://www.pexels.com/photo/men-in-training-at-swimming-pool-18353140/"
+      }
+    ]
+  }
+}
