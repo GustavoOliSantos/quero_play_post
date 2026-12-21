@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "5 passos para passes perfeitos",
+  "subtitulo": "Aprimore seu toque no futebol e no vôlei com dicas práticas",
+  "slides": [
+    {
+      "titulo": "Aquecimento dinâmico específico",
+      "texto": "Faça 5 minutos de movimentos que imitam o jogo: corridas curtas, polichinelos e rotações de braço para preparar músculos e evitar lesões.",
+      "foto": "dynamic warmup athletes"
+    },
+    {
+      "titulo": "Posicionamento dos pés ao receber",
+      "texto": "Mantenha os pés na largura dos ombros, joelhos levemente flexionados e corpo inclinado para controlar melhor a direção da bola.",
+      "foto": "soccer volley foot positioning"
+    },
+    {
+      "titulo": "Uso da visão periférica",
+      "texto": "Treine olhando para o ponto de contato e, ao mesmo tempo, escaneando o campo para antecipar movimentos dos companheiros e adversários.",
+      "foto": "peripheral vision sport"
+    },
+    {
+      "titulo": "Técnica de toque suave",
+      "texto": "Ao receber, absorva a energia da bola com o peito ou antebraço, usando o toque leve para direcionar com precisão.",
+      "foto": "soft ball touch"
+    },
+    {
+      "titulo": "Finalização sob pressão",
+      "texto": "Pratique finalizações rápidas após dribles curtos, mantendo a postura equilibrada e mirando cantos da meta ou zona de ataque.",
+      "foto": "pressure finishing goal"
+    }
+  ],
+  "chamada_final": "Salve esse carrossel e marque um amigo",
+  "legenda": "Você sabia que pequenos ajustes no aquecimento podem mudar seu desempenho? ⚽️🏐\nDescubra nos próximos slides como melhorar passes, visão periférica e finalizações tanto no futebol quanto no vôlei.\nDeslize 👉 para aprender e não esqueça de salvar, curtir e comentar qual dica você já usa!",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidadesesportivas",
+    "treinamento",
+    "passes",
+    "finalizacao",
+    "esporte",
+    "skill",
+    "bola",
+    "treino"
+  ],
+  "foto_capa": "football volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-21T17:57-03:00",
+  "fotos": {
+    "capa": {
+      "id": 39356383,
+      "busca": "football volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/39356383/pexels-photo-39356383.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Mateo Franciosi",
+      "pagina": "https://www.pexels.com/photo/intense-soccer-match-with-players-competing-for-ball-39356383/"
+    },
+    "slides": [
+      {
+        "id": 2424257,
+        "busca": "dynamic warmup athletes",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/2424257/pexels-photo-2424257.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RUN 4 FFWPU",
+        "pagina": "https://www.pexels.com/photo/man-wearing-yellow-tank-top-and-black-shorts-stretching-2424257/"
+      },
+      {
+        "id": 38468543,
+        "busca": "soccer volley foot positioning",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38468543/pexels-photo-38468543.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Olumide Adekunle",
+        "pagina": "https://www.pexels.com/photo/casual-soccer-player-with-vintage-ball-38468543/"
+      },
+      {
+        "id": 9986769,
+        "busca": "peripheral vision sport",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/9986769/pexels-photo-9986769.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kirill Lazarev",
+        "pagina": "https://www.pexels.com/photo/a-man-in-black-sweater-playing-basketball-9986769/"
+      },
+      {
+        "id": 8813499,
+        "busca": "soft ball touch",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/8813499/pexels-photo-8813499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kampus Production",
+        "pagina": "https://www.pexels.com/photo/children-playing-football-together-8813499/"
+      },
+      {
+        "id": 38616006,
+        "busca": "pressure finishing goal",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38616006/pexels-photo-38616006.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/dynamic-football-match-moment-captured-38616006/"
+      }
+    ]
+  }
+}
