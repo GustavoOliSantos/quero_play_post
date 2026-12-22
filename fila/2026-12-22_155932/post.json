@@ -1,0 +1,103 @@
+{
+  "tema": "areia",
+  "titulo": "Passes perfeitos: 5 dicas essenciais",
+  "subtitulo": "Aprenda técnicas simples que aumentam a precisão dos passes no futebol e no vôlei, sem equipamentos complicados",
+  "slides": [
+    {
+      "titulo": "Posição correta dos pés ao chutar",
+      "texto": "Coloque o pé de apoio ao lado da bola e o pé de chute em ângulo de 45°, garantindo força e direção mais precisas nos passes e finalizações.",
+      "foto": "football player kicking"
+    },
+    {
+      "titulo": "Como usar o punho na passagem",
+      "texto": "Use o punho firme, mas flexível, e direcione a bola com a palma aberta, assim o passe será mais controlado e rápido no voleibol.",
+      "foto": "volleyball player hand pass"
+    },
+    {
+      "titulo": "Mantenha o olhar na trajetória",
+      "texto": "Foque seus olhos no ponto onde a bola vai cair; antecipar a trajetória ajuda a posicionar o corpo e melhorar a recepção.",
+      "foto": "ball trajectory focus athlete"
+    },
+    {
+      "titulo": "Comunicação rápida com o parceiro",
+      "texto": "Combine palavras curtas como ‘ok’, ‘já’, ‘cuidado’ e gestos de mão; comunicação clara reduz erros e aumenta a velocidade do jogo.",
+      "foto": "team communication on court"
+    },
+    {
+      "titulo": "Treine com alvos pequenos",
+      "texto": "Monte alvos pequenos na parede ou no chão e pratique passes curtos, focando na precisão antes de aumentar a distância.",
+      "foto": "target practice sports"
+    }
+  ],
+  "chamada_final": "Salve este post, siga para mais dicas e compartilhe nos comentários!",
+  "legenda": "Você sabia que pequenos ajustes nos passes podem mudar o resultado do jogo? 🧐\n\nNeste carrossel eu mostro 5 dicas práticas para melhorar sua precisão tanto no futebol quanto no vôlei. ⚽🏐\n\nDeslize para o lado e descubra cada truque passo a passo.\n\nCurtiu? Salve, siga e comente qual dica você vai testar primeiro! 🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidadesdesportivas",
+    "passes",
+    "dicasdefutebol",
+    "dicasdevolei",
+    "treino",
+    "precisao",
+    "esporte",
+    "futebolbrasil",
+    "voleiBR"
+  ],
+  "foto_capa": "football volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-22T15:59-03:00",
+  "fotos": {
+    "capa": {
+      "id": 35252094,
+      "busca": "football volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/35252094/pexels-photo-35252094.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Fer Strange",
+      "pagina": "https://www.pexels.com/photo/intense-indoor-volleyball-game-action-35252094/"
+    },
+    "slides": [
+      {
+        "id": 31543183,
+        "busca": "football player kicking",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/31543183/pexels-photo-31543183.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/dynamic-action-shot-of-soccer-match-in-midfield-31543183/"
+      },
+      {
+        "id": 32711310,
+        "busca": "volleyball player hand pass",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32711310/pexels-photo-32711310.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Biong Abdalla",
+        "pagina": "https://www.pexels.com/photo/exciting-outdoor-volleyball-game-action-shot-32711310/"
+      },
+      {
+        "id": 9207380,
+        "busca": "ball trajectory focus athlete",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/9207380/pexels-photo-9207380.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mikhail Nilov",
+        "pagina": "https://www.pexels.com/photo/a-man-playing-golf-9207380/"
+      },
+      {
+        "id": 7324650,
+        "busca": "team communication on court",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/7324650/pexels-photo-7324650.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "cottonbro studio",
+        "pagina": "https://www.pexels.com/photo/group-of-cheerleaders-talking-7324650/"
+      },
+      {
+        "id": 6655487,
+        "busca": "target practice sports",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6655487/pexels-photo-6655487.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/target-archery-sheets-on-a-wall-6655487/"
+      }
+    ]
+  }
+}
