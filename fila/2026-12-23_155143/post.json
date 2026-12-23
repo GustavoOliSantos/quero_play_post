@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Domine passes no futebol e no vôlei",
+  "subtitulo": "Passo a passo simples para melhorar sua precisão e velocidade em campo e quadra",
+  "slides": [
+    {
+      "titulo": "Aquecimento dinâmico",
+      "texto": "Faça 5 minutos de corrida leve, seguidos de passes curtos e saques leves para ativar músculos.",
+      "foto": "dynamic warm up"
+    },
+    {
+      "titulo": "Posição dos pés",
+      "texto": "No futebol, mantenha o pé de apoio ao lado da bola; no vôlei, coloque o pé à frente para melhor controle.",
+      "foto": "foot placement training"
+    },
+    {
+      "titulo": "Toque leve na bola",
+      "texto": "Use a superfície interna do pé ou dos dedos das mãos, reduzindo força para melhorar precisão e velocidade de troca.",
+      "foto": "soft ball touch"
+    },
+    {
+      "titulo": "Reação rápida",
+      "texto": "Treine com parceiros lançando a bola aleatoriamente; reaja ao som ou movimento para melhorar tempo de resposta.",
+      "foto": "quick reaction drill"
+    },
+    {
+      "titulo": "Erros comuns",
+      "texto": "Evite olhar fixo na bola, não tensionar ombros e não usar o braço rígido; corrija imediatamente.",
+      "foto": "common mistakes sports"
+    }
+  ],
+  "chamada_final": "Salve este post e compartilhe com quem treina",
+  "legenda": "Você sabia que pequenas mudanças no aquecimento podem transformar seu desempenho? 💪 Descubra como otimizar passes no futebol e no vôlei.\n\nDeslize para o lado e siga cada dica prática. Cada slide traz um passo simples que você pode aplicar já nos treinos.\n\nCurtiu? Salve, comente sua maior dificuldade e siga nosso perfil para mais curiosidades esportivas! 🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "dicasdesporte",
+    "treinamento",
+    "passes",
+    "curiosidades",
+    "esporte",
+    "melhorarjogo",
+    "performance",
+    "coach"
+  ],
+  "foto_capa": "football volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-23T15:51-03:00",
+  "fotos": {
+    "capa": {
+      "id": 38728276,
+      "busca": "football volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/38728276/pexels-photo-38728276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Mateo Franciosi",
+      "pagina": "https://www.pexels.com/photo/soccer-player-in-action-on-the-field-38728276/"
+    },
+    "slides": [
+      {
+        "id": 6295752,
+        "busca": "dynamic warm up",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6295752/pexels-photo-6295752.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/a-man-in-black-shirt-working-out-in-the-gym-6295752/"
+      },
+      {
+        "id": 5384032,
+        "busca": "foot placement training",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/5384032/pexels-photo-5384032.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Allan Mas",
+        "pagina": "https://www.pexels.com/photo/faceless-female-alpinist-practicing-on-artificial-wall-in-gym-5384032/"
+      },
+      {
+        "id": 5789594,
+        "busca": "soft ball touch",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/5789594/pexels-photo-5789594.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/person-holding-brown-yarn-ball-5789594/"
+      },
+      {
+        "id": 13204961,
+        "busca": "quick reaction drill",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/13204961/pexels-photo-13204961.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Chris K",
+        "pagina": "https://www.pexels.com/photo/agility-ladder-and-marker-cones-on-a-football-field-13204961/"
+      },
+      {
+        "id": 8363153,
+        "busca": "common mistakes sports",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/8363153/pexels-photo-8363153.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/an-encouragement-quotes-on-brown-paper-8363153/"
+      }
+    ]
+  }
+}
