@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Melhore seu jogo com 5 hábitos simples",
+  "subtitulo": "Passos fáceis de aplicar no treino diário para ganhar performance e evitar lesões",
+  "slides": [
+    {
+      "titulo": "Aquecimento dinâmico eficiente",
+      "texto": "Faça 5 minutos de exercícios de mobilidade: polichinelos, agachamento, rotações de braço e tornozelo, preparando músculos e reduzindo risco de lesões.",
+      "foto": "dynamic warmup athletes"
+    },
+    {
+      "titulo": "Posicionamento correto no ataque",
+      "texto": "No futebol, alinhe o peito para a bola; no vôlei, mantenha os joelhos levemente dobrados e o peso sobre as pontas dos pés para maior potência.",
+      "foto": "football attack stance"
+    },
+    {
+      "titulo": "Treine reflexos com bola",
+      "texto": "Use uma bola leve e jogue contra a parede, pegando-a com as duas mãos alternadamente; aumenta tempo de reação para saques e passes.",
+      "foto": "ball rebound drill"
+    },
+    {
+      "titulo": "Snack energético rápido",
+      "texto": "30 minutos antes do jogo, coma banana com pasta de amendoim ou iogurte com granola; fornece energia sem peso extra.",
+      "foto": "healthy sports snack"
+    },
+    {
+      "titulo": "Previna lesões comuns",
+      "texto": "Fortaleça core e tornozelos, faça alongamentos pós‑treino e use calçado adequado; assim diminui torções e sobrecargas.",
+      "foto": "injury prevention exercises"
+    }
+  ],
+  "chamada_final": "Salve este carrossel, siga e compartilhe sua evolução nos comentários",
+  "legenda": "⚽️🏐 Quer evoluir no futebol ou no vôlei? Descobri 5 hábitos que realmente fazem diferença no rendimento.\n\nDeslize para a esquerda e veja cada dica prática, que você pode colocar em ação hoje mesmo nos treinos.\n\nCurtiu? Deixe seu like, comente qual dica você vai testar e não esqueça de seguir para mais curiosidades esportivas!",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "esporte",
+    "desempenho",
+    "treino",
+    "dicaspraticas",
+    "curiosidades",
+    "motivacao",
+    "saudavel",
+    "performance"
+  ],
+  "foto_capa": "sports action collage",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-24T15:31-03:00",
+  "fotos": {
+    "capa": {
+      "id": 32941070,
+      "busca": "sports action collage",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/32941070/pexels-photo-32941070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "El gringo photo",
+      "pagina": "https://www.pexels.com/photo/exciting-soccer-match-action-on-green-field-32941070/"
+    },
+    "slides": [
+      {
+        "id": 7187838,
+        "busca": "dynamic warmup athletes",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/7187838/pexels-photo-7187838.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/man-in-purple-t-shirt-stretching-hands-7187838/"
+      },
+      {
+        "id": 41439149,
+        "busca": "football attack stance",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/41439149/pexels-photo-41439149.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mateo Franciosi",
+        "pagina": "https://www.pexels.com/photo/soccer-players-compete-in-intense-match-41439149/"
+      },
+      {
+        "id": 32643090,
+        "busca": "ball rebound drill",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32643090/pexels-photo-32643090.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Eddie O.",
+        "pagina": "https://www.pexels.com/photo/tennis-ball-on-court-with-sunlight-in-houston-32643090/"
+      },
+      {
+        "id": 12955793,
+        "busca": "healthy sports snack",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12955793/pexels-photo-12955793.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Atlantic Ambience",
+        "pagina": "https://www.pexels.com/photo/full-shot-of-various-nuts-12955793/"
+      },
+      {
+        "id": 4506160,
+        "busca": "injury prevention exercises",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/4506160/pexels-photo-4506160.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "kaboompics",
+        "pagina": "https://www.pexels.com/photo/crop-unrecognizable-chiropractor-and-female-patient-with-elastic-tape-4506160/"
+      }
+    ]
+  }
+}
