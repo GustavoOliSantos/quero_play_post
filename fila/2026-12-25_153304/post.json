@@ -1,0 +1,100 @@
+{
+  "tema": "areia",
+  "titulo": "Segredos que mudam seu jogo",
+  "subtitulo": "Descubra fatos pouco conhecidos que podem melhorar seu desempenho no campo e na quadra",
+  "slides": [
+    {
+      "titulo": "Posicionamento defensivo no futebol",
+      "texto": "Mantenha a linha em bloco, alinhando o zagueiro central com os laterais para fechar espaços e evitar passes entre linhas.",
+      "foto": "soccer defensive line"
+    },
+    {
+      "titulo": "Comunicação na rede de vôlei",
+      "texto": "Use frases curtas como ‘Eu’ ou ‘Eu cubro’ para coordenar a defesa e evitar colisões entre levantadores e bloqueadores.",
+      "foto": "volleyball team communication"
+    },
+    {
+      "titulo": "Bola parada: escanteio preciso",
+      "texto": "Treine a curva da bola usando a parte interna do pé e mirando no ponto de salto do atacante, aumenta a taxa de gol.",
+      "foto": "soccer corner kick"
+    },
+    {
+      "titulo": "Saques estratégicos no vôlei",
+      "texto": "Varie entre saque flutuante e viagem curvada, mirando nos receptores menos experientes para forçar erros no ataque adversário.",
+      "foto": "volleyball serve variation"
+    },
+    {
+      "titulo": "Recuperação rápida entre lances",
+      "texto": "Beba água, faça respiração profunda e alongue quadríceps por 10 segundos; isso reduz fadiga e melhora a explosão.",
+      "foto": "athlete quick recovery"
+    }
+  ],
+  "chamada_final": "Salve este post e compartilhe sua dica favorita nos comentários",
+  "legenda": "⚽️ Você sabia que pequenos ajustes podem transformar seu desempenho? No futebol e no vôlei, detalhes contam muito. 👉 Deslize para descobrir 5 dicas práticas que você pode aplicar já! 💡 Cada slide traz um truque simples, direto ao ponto, para melhorar seu jogo. 🌟 Curtiu? Salve, siga e comente qual dica você vai testar primeiro!",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "esporte",
+    "dicas",
+    "treinamento",
+    "jogo",
+    "paixão"
+  ],
+  "foto_capa": "soccer and volleyball collage",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-25T15:33-03:00",
+  "fotos": {
+    "capa": {
+      "id": 38745768,
+      "busca": "soccer and volleyball collage",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/38745768/pexels-photo-38745768.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Miguel Guerra",
+      "pagina": "https://www.pexels.com/photo/teenager-playing-volleyball-in-ciudad-de-mexico-38745768/"
+    },
+    "slides": [
+      {
+        "id": 15955018,
+        "busca": "soccer defensive line",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/15955018/pexels-photo-15955018.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Laura Rincón",
+        "pagina": "https://www.pexels.com/photo/women-playing-football-15955018/"
+      },
+      {
+        "id": 33228555,
+        "busca": "volleyball team communication",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/33228555/pexels-photo-33228555.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Merve Erten",
+        "pagina": "https://www.pexels.com/photo/teenagers-playing-volleyball-in-outdoor-court-33228555/"
+      },
+      {
+        "id": 41607047,
+        "busca": "soccer corner kick",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/41607047/pexels-photo-41607047.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Daniel Villalpando",
+        "pagina": "https://www.pexels.com/photo/female-soccer-player-taking-corner-kick-on-field-41607047/"
+      },
+      {
+        "id": 38041886,
+        "busca": "soccer and volleyball collage",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38041886/pexels-photo-38041886.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Fer Strange",
+        "pagina": "https://www.pexels.com/photo/two-female-volleyball-players-resting-in-front-of-net-38041886/"
+      },
+      {
+        "id": 4720499,
+        "busca": "athlete quick recovery",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/4720499/pexels-photo-4720499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Ketut Subiyanto",
+        "pagina": "https://www.pexels.com/photo/man-in-black-t-shirt-and-blue-shorts-holding-red-plastic-bottle-4720499/"
+      }
+    ]
+  }
+}
