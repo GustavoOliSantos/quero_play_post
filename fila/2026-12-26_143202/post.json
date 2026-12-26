@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Aumente a precisão dos passes",
+  "subtitulo": "5 dicas práticas para dominar passes no futebol e vôlei",
+  "slides": [
+    {
+      "titulo": "Posição dos pés equilibrada",
+      "texto": "Mantenha o peso distribuído, joelhos levemente dobrados e pés na largura dos ombros para garantir controle ao passar.",
+      "foto": "football foot positioning"
+    },
+    {
+      "titulo": "Olhe para o alvo",
+      "texto": "Foque o ponto onde a bola deve chegar antes de tocar, isso reduz erros de direção e aumenta a confiança.",
+      "foto": "volleyball player aiming"
+    },
+    {
+      "titulo": "Use o peito da perna",
+      "texto": "No futebol, encoste a bola no peito da coxa, não no tornozelo, para passes mais firmes e precisos.",
+      "foto": "soccer thigh pass"
+    },
+    {
+      "titulo": "Contato suave nas mãos",
+      "texto": "No vôlei, toque a bola com as pontas dos dedos e siga o movimento para direcionar com maior exatidão.",
+      "foto": "volleyball hand contact"
+    },
+    {
+      "titulo": "Treino de alvo curto",
+      "texto": "Monte cones a 2‑3 metros, pratique passes rápidos e verifique a consistência; aumente a distância gradualmente.",
+      "foto": "sports target drill"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e treine hoje!",
+  "legenda": "Você já percebeu como pequenos ajustes fazem diferença nos passes?\n\nConfira essas 5 dicas que funcionam tanto no futebol quanto no vôlei e veja sua precisão melhorar.\n\nDeslize para o lado e coloque em prática agora mesmo! 💪⚽🏐\n\nComente qual dica você vai testar primeiro e não esqueça de seguir para mais curiosidades.",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "passes",
+    "dicasdeesporte",
+    "treinamento",
+    "precisao",
+    "esportelivre",
+    "curiosidades",
+    "jogandocomqualidade",
+    "melhordesportista"
+  ],
+  "foto_capa": "football volleyball crossover",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-26T14:32-03:00",
+  "fotos": {
+    "capa": {
+      "id": 10350338,
+      "busca": "football volleyball crossover",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/10350338/pexels-photo-10350338.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "cottonbro studio",
+      "pagina": "https://www.pexels.com/photo/good-looking-man-holding-a-ball-10350338/"
+    },
+    "slides": [
+      {
+        "id": 33257247,
+        "busca": "football foot positioning",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/33257247/pexels-photo-33257247.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/young-soccer-player-in-action-on-sunny-day-33257247/"
+      },
+      {
+        "id": 36681501,
+        "busca": "volleyball player aiming",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/36681501/pexels-photo-36681501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Thang Nguyen",
+        "pagina": "https://www.pexels.com/photo/outdoor-volleyball-game-in-urban-setting-36681501/"
+      },
+      {
+        "id": 38040078,
+        "busca": "soccer thigh pass",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38040078/pexels-photo-38040078.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/intense-youth-soccer-match-in-action-38040078/"
+      },
+      {
+        "id": 6203700,
+        "busca": "volleyball hand contact",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203700/pexels-photo-6203700.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/a-volleyball-player-putting-athletic-tape-on-fingers-6203700/"
+      },
+      {
+        "id": 39567216,
+        "busca": "sports target drill",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/39567216/pexels-photo-39567216.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Zhengyang TIAN",
+        "pagina": "https://www.pexels.com/photo/outdoor-archery-range-with-target-boards-39567216/"
+      }
+    ]
+  }
+}
