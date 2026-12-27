@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "Evite esses erros no saque e chute",
+  "subtitulo": "Descubra como corrigir falhas simples e melhorar seu desempenho em vôlei e futebol",
+  "slides": [
+    {
+      "titulo": "Posição dos pés",
+      "texto": "Mantenha os pés alinhados ao alvo; no vôlei, pés paralelos à linha de base; no futebol, apoio firme para força e direção",
+      "foto": "volleyball serving stance"
+    },
+    {
+      "titulo": "Contato com a bola",
+      "texto": "Toque a bola com a parte interna do pé ou com a mão aberta; evite o calcanhar ou dedos fechados",
+      "foto": "football kicking foot"
+    },
+    {
+      "titulo": "Follow‑through",
+      "texto": "Continue o movimento após o contato, direcionando a energia; no vôlei, siga com o braço; no futebol, estenda a perna",
+      "foto": "volleyball arm follow through"
+    },
+    {
+      "titulo": "Respiração",
+      "texto": "Respire fundo antes de executar e expire ao acertar; controla tensão e melhora precisão",
+      "foto": "athlete breathing focus"
+    },
+    {
+      "titulo": "Rotina de prática",
+      "texto": "Reserve 10 minutos diários focando cada ponto; use alvos e registre progresso para evoluir rápido",
+      "foto": "sports training routine"
+    }
+  ],
+  "chamada_final": "Salve este post e compartilhe sua evolução nos comentários!",
+  "legenda": "Já percebeu como pequenos detalhes podem mudar o resultado do seu saque ou chute? 🤔\n\nNeste carrossel mostro erros comuns e como corrigi-los passo a passo, para você evoluir no vôlei e no futebol.\n\nDeslize para o lado, aplique as dicas e marque alguém que precisa melhorar. 💪🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "esporte",
+    "dicas",
+    "treinamento",
+    "performance",
+    "saque",
+    "chute",
+    "melhoria",
+    "jogadores",
+    "técnica"
+  ],
+  "foto_capa": "volleyball football action",
+  "assunto_foto": "football volleyball",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-27T14:55-03:00",
+  "fotos": {
+    "capa": {
+      "id": 34289741,
+      "busca": "volleyball football action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/34289741/pexels-photo-34289741.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Gustavo  Velis",
+      "pagina": "https://www.pexels.com/photo/female-volleyball-player-with-ball-and-net-34289741/"
+    },
+    "slides": [
+      {
+        "id": 12169074,
+        "busca": "volleyball football action",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169074/pexels-photo-12169074.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/ball-hitting-a-beach-volleyball-net-12169074/"
+      },
+      {
+        "id": 5247206,
+        "busca": "football kicking foot",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/5247206/pexels-photo-5247206.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Thirdman",
+        "pagina": "https://www.pexels.com/photo/legs-of-football-player-with-ball-on-grass-field-5247206/"
+      },
+      {
+        "id": 12169368,
+        "busca": "volleyball arm follow through",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169368/pexels-photo-12169368.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/shirtless-men-in-jump-12169368/"
+      },
+      {
+        "id": 4908547,
+        "busca": "athlete breathing focus",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/4908547/pexels-photo-4908547.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Ketut Subiyanto",
+        "pagina": "https://www.pexels.com/photo/man-with-thumbs-on-forehead-4908547/"
+      },
+      {
+        "id": 19528497,
+        "busca": "sports training routine",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/19528497/pexels-photo-19528497.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Kelly",
+        "pagina": "https://www.pexels.com/photo/runners-training-on-a-street-19528497/"
+      }
+    ]
+  }
+}
