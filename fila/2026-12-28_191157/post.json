@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Aumente sua visão de jogo agora",
+  "subtitulo": "5 passos simples para ler jogadas e antecipar lances no futebol e no vôlei",
+  "slides": [
+    {
+      "titulo": "Observe a formação inicial",
+      "texto": "Antes do início, analise a disposição dos jogadores e identifique padrões de ataque e defesa.",
+      "foto": "football formation diagram"
+    },
+    {
+      "titulo": "Foque nas linhas de passe",
+      "texto": "Durante a partida, acompanhe os passes curtos; eles revelam a intenção do time e criam oportunidades.",
+      "foto": "volleyball pass line"
+    },
+    {
+      "titulo": "Use pontos de referência",
+      "texto": "Marque pontos fixos na quadra ou campo, como a marca do meio-campo, para orientar seus movimentos.",
+      "foto": "soccer field markers"
+    },
+    {
+      "titulo": "Treine com vídeos lentos",
+      "texto": "Assista a jogadas em câmera lenta, pause e imagine a próxima ação para melhorar a antecipação.",
+      "foto": "slow motion replay"
+    },
+    {
+      "titulo": "Evite focar só na bola",
+      "texto": "Concentre-se também nos jogadores livres; perder a visão dos desmarcados pode custar uma jogada.",
+      "foto": "players moving off ball"
+    }
+  ],
+  "chamada_final": "Salve este post e pratique a visão de jogo hoje",
+  "legenda": "Você já sentiu que perde a jogada porque não percebeu o que o time adversário preparava? 🤔\n\nCom esses 5 passos você vai treinar sua visão de campo e quadra, antecipando lances como os profissionais.\n\nDeslize para o lado e descubra cada dica prática. Depois, compartilhe nos comentários qual dica já usa! 💬\n\nMarque alguém que precisa melhorar a leitura de jogo e siga para mais curiosidades esportivas.",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "visãodejogo",
+    "dicasesportivas",
+    "treinamento",
+    "curiosidades",
+    "esporte",
+    "jogadas",
+    "anticipe",
+    "melhoreseuJogo"
+  ],
+  "foto_capa": "football volleyball vision",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-28T19:11-03:00",
+  "fotos": {
+    "capa": {
+      "id": 35272509,
+      "busca": "football volleyball vision",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/35272509/pexels-photo-35272509.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Critical Smith",
+      "pagina": "https://www.pexels.com/photo/athletic-woman-with-volleyball-in-sports-court-35272509/"
+    },
+    "slides": [
+      {
+        "id": 14038276,
+        "busca": "football formation diagram",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/14038276/pexels-photo-14038276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Chris Duan",
+        "pagina": "https://www.pexels.com/photo/an-aerial-shot-of-football-players-on-a-field-14038276/"
+      },
+      {
+        "id": 6203705,
+        "busca": "volleyball pass line",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203705/pexels-photo-6203705.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/person-in-black-shorts-and-green-sneakers-6203705/"
+      },
+      {
+        "id": 15521639,
+        "busca": "soccer field markers",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/15521639/pexels-photo-15521639.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Tom Van Dyck",
+        "pagina": "https://www.pexels.com/photo/a-line-on-a-soccer-pitch-15521639/"
+      },
+      {
+        "id": 109358,
+        "busca": "slow motion replay",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/109358/pexels-photo-109358.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Jeremy Levin",
+        "pagina": "https://www.pexels.com/photo/pink-and-white-led-light-illustration-109358/"
+      },
+      {
+        "id": 6409107,
+        "busca": "players moving off ball",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6409107/pexels-photo-6409107.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Omar Ramadan",
+        "pagina": "https://www.pexels.com/photo/team-playing-football-on-sports-field-6409107/"
+      }
+    ]
+  }
+}
