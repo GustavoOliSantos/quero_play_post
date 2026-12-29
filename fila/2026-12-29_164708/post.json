@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "Domine jogadas‑chave no futebol e vôlei",
+  "subtitulo": "5 passos simples para elevar seu desempenho em campo e quadra",
+  "slides": [
+    {
+      "titulo": "Ajuste postura ao saque",
+      "texto": "Mantenha os pés alinhados, ombros relaxados e projete a força do tronco para aumentar potência e precisão no saque.",
+      "foto": "volleyball serve technique"
+    },
+    {
+      "titulo": "Controle a bola no peito",
+      "texto": "Use o peito para abafar passes curtos, garantindo toque firme e visão rápida para a próxima jogada.",
+      "foto": "football chest control"
+    },
+    {
+      "titulo": "Posicionamento na rede",
+      "texto": "Fique a um passo da rede, mãos prontas e pernas flexas para bloquear ou atacar com velocidade máxima.",
+      "foto": "volleyball net block"
+    },
+    {
+      "titulo": "Leitura de jogo",
+      "texto": "Observe o movimento dos adversários e antecipe passes; isso cria oportunidades de contra‑ataque tanto no futebol quanto no vôlei.",
+      "foto": "football game reading"
+    },
+    {
+      "titulo": "Recuperação rápida",
+      "texto": "Respire fundo, faça alongamentos leves e hidrate‑se entre pontos para manter energia e evitar lesões.",
+      "foto": "sports recovery stretch"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e melhore seu jogo!",
+  "legenda": "Você sabia que pequenos ajustes podem transformar seu desempenho? 📈\n\nDeslize para o lado e descubra 5 dicas práticas que funcionam tanto no futebol quanto no vôlei. Cada slide traz um passo fácil de aplicar hoje mesmo.\n\nCurtiu? Compartilhe com os amigos, deixe seu comentário e siga para mais curiosidades esportivas! 🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "esporte",
+    "treinamento",
+    "tecnica",
+    "dicas",
+    "performance",
+    "passos",
+    "aprendizado"
+  ],
+  "foto_capa": "football volleyball action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-29T16:47-03:00",
+  "fotos": {
+    "capa": {
+      "id": 6203581,
+      "busca": "football volleyball action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/6203581/pexels-photo-6203581.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Pavel Danilyuk",
+      "pagina": "https://www.pexels.com/photo/woman-spiking-a-ball-6203581/"
+    },
+    "slides": [
+      {
+        "id": 36513047,
+        "busca": "football volleyball action",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/36513047/pexels-photo-36513047.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Zsolt Bodnár",
+        "pagina": "https://www.pexels.com/photo/amateur-football-match-in-vasarosnameny-36513047/"
+      },
+      {
+        "id": 38615928,
+        "busca": "football chest control",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/38615928/pexels-photo-38615928.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/intense-soccer-match-on-green-field-action-shot-38615928/"
+      },
+      {
+        "id": 6203529,
+        "busca": "volleyball net block",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203529/pexels-photo-6203529.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/man-in-black-t-shirt-playing-basketball-6203529/"
+      },
+      {
+        "id": 32190714,
+        "busca": "football game reading",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/32190714/pexels-photo-32190714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Franco Monsalvo",
+        "pagina": "https://www.pexels.com/photo/action-packed-football-match-under-stadium-lights-32190714/"
+      },
+      {
+        "id": 35342402,
+        "busca": "sports recovery stretch",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/35342402/pexels-photo-35342402.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Sebastien LOEILLOT",
+        "pagina": "https://www.pexels.com/photo/athletic-man-stretching-on-beach-sand-35342402/"
+      }
+    ]
+  }
+}
