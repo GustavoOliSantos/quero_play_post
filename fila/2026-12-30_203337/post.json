@@ -1,0 +1,104 @@
+{
+  "tema": "areia",
+  "titulo": "Domine cabeceio e bloqueio em 5 passos",
+  "subtitulo": "Dicas práticas para elevar seu desempenho no futebol e no vôlei",
+  "slides": [
+    {
+      "titulo": "Posição correta do corpo",
+      "texto": "Mantenha o peito aberto, olhos na bola e flexione os joelhos para gerar impulso ao cabecear ou bloquear.",
+      "foto": "football header technique"
+    },
+    {
+      "titulo": "Tempo de salto preciso",
+      "texto": "Calcule o momento exato: suba 0,2 s antes da chegada da bola para otimizar potência e controle.",
+      "foto": "volleyball jump timing"
+    },
+    {
+      "titulo": "Treino de força explosiva",
+      "texto": "Faça 3 séries de 8 repetições de agachamento com salto e pliometria para aumentar força nos membros inferiores.",
+      "foto": "explosive leg training"
+    },
+    {
+      "titulo": "Erros comuns a evitar",
+      "texto": "Não encoste o queixo, evite olhar para baixo e não use os braços para impulsionar a bola.",
+      "foto": "common mistakes sports"
+    },
+    {
+      "titulo": "Mito vs verdade",
+      "texto": "Mito: só jogadores altos bloqueiam bem. Verdade: técnica e timing superam altura.",
+      "foto": "myth vs truth volleyball"
+    }
+  ],
+  "chamada_final": "Salve este post e pratique hoje mesmo!",
+  "legenda": "Quer melhorar seu cabeceio no futebol ou seu bloqueio no vôlei? 🤔\n\nDeslize para descobrir passos simples que vão transformar seu jogo. Cada dica é prática e fácil de aplicar nos treinos.\n\nCurtiu? Deixe seu comentário, siga o perfil e compartilhe com os amigos que também amam futebol e vôlei! 💪",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "treinos",
+    "cabeceio",
+    "bloqueio",
+    "dicasdeesporte",
+    "desempenho",
+    "esporte",
+    "futebolbrasileiro",
+    "voleiBR",
+    "aprendizados"
+  ],
+  "foto_capa": "football volley action",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-30T20:33-03:00",
+  "fotos": {
+    "capa": {
+      "id": 30704061,
+      "busca": "football volley action",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/30704061/pexels-photo-30704061.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "Pew Nguyen",
+      "pagina": "https://www.pexels.com/photo/soccer-player-practicing-on-tropical-field-30704061/"
+    },
+    "slides": [
+      {
+        "id": 37004062,
+        "busca": "football header technique",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/37004062/pexels-photo-37004062.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Chris wade NTEZICIMPA",
+        "pagina": "https://www.pexels.com/photo/dynamic-soccer-match-with-player-jumping-for-ball-37004062/"
+      },
+      {
+        "id": 6203648,
+        "busca": "volleyball jump timing",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6203648/pexels-photo-6203648.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Pavel Danilyuk",
+        "pagina": "https://www.pexels.com/photo/people-playing-volleyball-6203648/"
+      },
+      {
+        "id": 6740088,
+        "busca": "explosive leg training",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6740088/pexels-photo-6740088.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Mikhail Nilov",
+        "pagina": "https://www.pexels.com/photo/woman-doing-feet-exercise-6740088/"
+      },
+      {
+        "id": 6538990,
+        "busca": "common mistakes sports",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/6538990/pexels-photo-6538990.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Tima Miroshnichenko",
+        "pagina": "https://www.pexels.com/photo/a-frustrated-fencer-sitting-in-a-bench-6538990/"
+      },
+      {
+        "id": 19760805,
+        "busca": "myth vs truth volleyball",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/19760805/pexels-photo-19760805.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Alejandra D",
+        "pagina": "https://www.pexels.com/photo/man-serving-ball-on-beach-volleyball-pitch-19760805/"
+      }
+    ]
+  }
+}
