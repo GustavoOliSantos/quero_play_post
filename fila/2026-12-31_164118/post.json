@@ -1,0 +1,102 @@
+{
+  "tema": "areia",
+  "titulo": "5 curiosidades que mudam seu jogo",
+  "subtitulo": "Descubra fatos pouco conhecidos sobre futebol e vôlei em cinco passos simples",
+  "slides": [
+    {
+      "titulo": "Como nasceu a bola de futebol",
+      "texto": "A primeira bola oficial foi feita de couro e borracha em 1855, inspirada nos jogos de rua ingleses, evoluindo para o design com 32 painéis usado hoje.",
+      "foto": "vintage football ball"
+    },
+    {
+      "titulo": "Toque máximo no vôlei",
+      "texto": "Na maioria das competições, a equipe tem até três toques antes de enviar a bola ao adversário, mas o toque de bloqueio não conta como um dos três.",
+      "foto": "volleyball team rally"
+    },
+    {
+      "titulo": "Efeito curva no chute",
+      "texto": "Aplicar rotação interna na bola ao chutar gera a curva, como o famoso ‘bending’ de Roberto Carlos, surpreendendo o goleiro e a defesa.",
+      "foto": "soccer ball curve"
+    },
+    {
+      "titulo": "Posição ideal do atacante",
+      "texto": "O atacante deve alinhar a corrida com a linha de ataque, mantendo o centro de gravidade baixo para ganhar potência e precisão no ataque.",
+      "foto": "volleyball attacker jump"
+    },
+    {
+      "titulo": "Erro comum no cruzamento",
+      "texto": "Muitos jogadores cruzam a bola demais, tornando o passe previsível; mantenha a trajetória curta e use o peito para maior controle.",
+      "foto": "soccer crossing error"
+    }
+  ],
+  "chamada_final": "Salve este carrossel e compartilhe com amigos",
+  "legenda": "Você sabia que a bola de futebol tem uma história que começou no século XIX? ⚽️\n\nNo vôlei, o número de toques parece simples, mas o bloqueio tem sua própria regra. 🏐\n\nCurtiu as curiosidades? Arraste para o lado e aprenda mais, depois marque alguém que vai amar saber disso! 🚀",
+  "hashtags": [
+    "futebol",
+    "volei",
+    "curiosidades",
+    "esporte",
+    "bola",
+    "dicasdesportivas",
+    "aprendizado",
+    "fatosinteressantes",
+    "futebolbrasil",
+    "voleibolbrasil"
+  ],
+  "foto_capa": "football volleyball collage",
+  "assunto_foto": "sports",
+  "modelo": "groq/openai/gpt-oss-120b",
+  "gerado_em": "2026-12-31T16:41-03:00",
+  "fotos": {
+    "capa": {
+      "id": 36866634,
+      "busca": "football volleyball collage",
+      "orientacao": "portrait",
+      "baixar": "https://images.pexels.com/photos/36866634/pexels-photo-36866634.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fotografo": "maximiliano morgante",
+      "pagina": "https://www.pexels.com/photo/athlete-performing-handstand-with-volleyball-36866634/"
+    },
+    "slides": [
+      {
+        "id": 5246969,
+        "busca": "vintage football ball",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/5246969/pexels-photo-5246969.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Thirdman",
+        "pagina": "https://www.pexels.com/photo/football-player-sitting-beside-a-ball-5246969/"
+      },
+      {
+        "id": 12394044,
+        "busca": "volleyball team rally",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12394044/pexels-photo-12394044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Denniz Futalan",
+        "pagina": "https://www.pexels.com/photo/group-of-women-playing-volleyball-12394044/"
+      },
+      {
+        "id": 40329031,
+        "busca": "soccer ball curve",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/40329031/pexels-photo-40329031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "Shabran Niami",
+        "pagina": "https://www.pexels.com/photo/soccer-balls-on-indoor-court-40329031/"
+      },
+      {
+        "id": 12169050,
+        "busca": "volleyball attacker jump",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/12169050/pexels-photo-12169050.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "RDNE Stock project",
+        "pagina": "https://www.pexels.com/photo/jumping-man-midair-while-playing-volleyball-12169050/"
+      },
+      {
+        "id": 7850928,
+        "busca": "soccer crossing error",
+        "orientacao": "landscape",
+        "baixar": "https://images.pexels.com/photos/7850928/pexels-photo-7850928.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "fotografo": "israel chevrand",
+        "pagina": "https://www.pexels.com/photo/a-soccer-ball-on-the-grass-7850928/"
+      }
+    ]
+  }
+}
